@@ -1,3 +1,15 @@
+#### 0. Sumário
+
+[1. Nomeação](#1-nomeação)
+
+[2. Formatação](#2-formatação)
+    
+[3. Comentários](#3-comentários)
+
+[4. Boas Práticas](#4-boas-práticas)
+
+-----
+
 #### 1. Nomeação
 
 **1.1.** Usar camelCase para nomear atributos.
@@ -115,7 +127,7 @@
 
 ```
 
-**[[Voltar ao topo|Folha-de-Estilo#Folha-de-Estilo]]**
+**[[Voltar ao topo|Folha-de-Estilo#folha-de-estilo]]**
 
 
 #### 2. Formatação
