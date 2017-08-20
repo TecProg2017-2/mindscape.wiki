@@ -115,5 +115,5 @@
 
 ```
 
-**[[Voltar ao topo|Folha-de-Estilo#folha-de-estilo]]**
+**[[Voltar ao topo|Folha-de-Estilo#Folha-de-Estilo]]**
 
