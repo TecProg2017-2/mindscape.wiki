@@ -307,7 +307,7 @@
 ```
 
 
-**[[Voltar ao topo|Folha-de-Estilo#folha-de-estilo]]**
+**[[Voltar ao topo|Folha-de-Estilo]]**
 
 #### 3. Comentários
 
@@ -343,7 +343,7 @@
 ```
 
 
-**[[Voltar ao topo|Folha-de-Estilo#folha-de-estilo]]**
+**[[Voltar ao topo|Folha-de-Estilo]]**
 
 #### 4. Boas Práticas
 
