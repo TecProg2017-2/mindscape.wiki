@@ -65,14 +65,14 @@
 ``` Java
 
     // Exemplo bom
-    public class EventException : public Exception{
+    class EventException : public Exception{
         public EventException(string message){
             super(message);
         }
     }
 
     // Exemplo ruim
-    public class eventexception : public Exception{
+    class eventexception : public Exception{
         public EventException(string message){
             super(message);
         }
