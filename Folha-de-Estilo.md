@@ -65,15 +65,15 @@
 ``` Java
 
     // Exemplo bom
-    public class EventException extends Exception{
-        public EventException(String message){
+    public class EventException : public Exception{
+        public EventException(string message){
             super(message);
         }
     }
 
     // Exemplo ruim
-    public class eventexception extends Exception{
-        public EventException(String message){
+    public class eventexception : public Exception{
+        public EventException(string message){
             super(message);
         }
     }
