@@ -30,12 +30,12 @@
 ``` C++
 
     // Exemplo bom
-    void set_student_name(int student_name){
+    void set_student_name(int student_name) {
         this.student_name = student_name;
     }
 
     // Exemplo ruim
-    void setstudentname(int studentname){
+    void setstudentname(int studentname) {
         this.studentName = studentname;
     }
 ```
@@ -45,14 +45,14 @@
 ``` C++
 
     // Exemplo bom
-    private void register_user(User user){
+    void register_user(User user) {
         UserDAO user_DAO = new UserDAO();
 
         user_DAO.save_user(user);
     }
 
     // Exemplo ruim
-    private void user_registration(User user){
+    void user_registration(User user) {
         UserDAO user_DAO = new UserDAO();
 
         user_DAO.save_user(user);
@@ -65,13 +65,13 @@
 ``` Java
 
     // Exemplo bom
-    class EventException : public Exception{
+    class EventException : public Exception {
         ...
 
     }
 
     // Exemplo ruim
-    class eventexception : public Exception{
+    class eventexception : public Exception {
         ...
 
     }
@@ -124,6 +124,8 @@
     string URL_post = https://google/api/save;
 
 ```
+
+
 
 **[[Voltar ao topo|Folha-de-Estilo]]**
 
