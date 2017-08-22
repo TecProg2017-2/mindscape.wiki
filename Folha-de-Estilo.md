@@ -137,13 +137,13 @@
 ``` C++
     
     // Exemplo bom
-    string getStudentName(){
-        return studentName;
+    string get_student_name(){
+        return student_name;
     }
 
     // Exemplo ruim
-    string getStudentName(){
-    return studentName;
+    string get_student_name(){
+        return student_name;
     }
 ```
 
@@ -152,10 +152,24 @@
 ``` C++
 
     // Exemplo bom
-   
+    int img_flags = IMG_INIT_PNG;
+
+    if(SDL_Init(SDL_INIT_VIDEO|SDL_INIT_AUDIO) < 0) {
+        throw_error("SDL_Init");
+    }
+
+    if(!(IMG_Init(IMG_INIT_PNG) & img_flags)) {
+        throw_error("IMG_Init");
+    }
 
     // Exemplo ruim
-   
+    int img_flags = IMG_INIT_PNG;
+    if(SDL_Init(SDL_INIT_VIDEO|SDL_INIT_AUDIO) < 0) {
+        throw_error("SDL_Init");
+    }
+    if(!(IMG_Init(IMG_INIT_PNG) & img_flags)) {
+        throw_error("IMG_Init");
+    }
 
 ```
 
