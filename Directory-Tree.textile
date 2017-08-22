@@ -1,0 +1,147 @@
+mindscape
+    ├── CMakeLists.txt
+    ├── control.sh
+    ├── data
+    │   ├── 1.level.dat
+    │   ├── 2.level.dat
+    │   ├── backup
+    │   ├── credits_scene.dat
+    │   ├── game_over.dat
+    │   ├── instructions_scene.dat
+    │   ├── menu.dat
+    │   ├── pause.dat
+    │   ├── pause_objects.dat
+    │   ├── play_pause_buttons.dat
+    │   └── win.dat
+    ├── debian
+    │   ├── changelog
+    │   ├── compat
+    │   ├── control
+    │   ├── copyright
+    │   ├── docs
+    │   ├── init.d.ex
+    │   ├── install
+    │   ├── manpage.1.ex
+    │   ├── manpage.sgml.ex
+    │   ├── manpage.xml.ex
+    │   ├── menu.ex
+    │   ├── mindscape.cron.d.ex
+    │   ├── mindscape.default.ex
+    │   ├── mindscape.doc-base.EX
+    │   ├── postinst.ex
+    │   ├── postrm.ex
+    │   ├── preinst.ex
+    │   ├── prerm.ex
+    │   ├── README.Debian
+    │   ├── README.source
+    │   ├── rules
+    │   ├── source
+    │   │   └── format
+    │   └── watch.ex
+    ├── engine
+    │   ├── CMakeLists.txt
+    │   ├── include
+    │   │   ├── animation.hpp
+    │   │   ├── audio.hpp
+    │   │   ├── CMakeLists.txt
+    │   │   ├── color.hpp
+    │   │   ├── component.hpp
+    │   │   ├── event_handler.hpp
+    │   │   ├── event.hpp
+    │   │   ├── game.hpp
+    │   │   ├── game_object.hpp
+    │   │   ├── hitbox.hpp
+    │   │   ├── image.hpp
+    │   │   ├── keyboard_event.hpp
+    │   │   ├── level.hpp
+    │   │   ├── observable.hpp
+    │   │   ├── observer.hpp
+    │   │   ├── persistence_dat.hpp
+    │   │   ├── persistence.hpp
+    │   │   ├── persistence_map.hpp
+    │   │   ├── physics.hpp
+    │   │   ├── scene.hpp
+    │   │   ├── SDL2basics.hpp
+    │   │   ├── state_map.hpp
+    │   │   ├── text.hpp
+    │   │   ├── time.hpp
+    │   │   ├── timer.hpp
+    │   │   └── translator.hpp
+    │   └── src
+    │       ├── animation.cpp
+    │       ├── audio.cpp
+    │       ├── component.cpp
+    │       ├── event_handler.cpp
+    │       ├── game.cpp
+    │       ├── game_object.cpp
+    │       ├── hitbox.cpp
+    │       ├── image.cpp
+    │       ├── keyboard_event.cpp
+    │       ├── level.cpp
+    │       ├── persistence_dat.cpp
+    │       ├── persistence_map.cpp
+    │       ├── physics.cpp
+    │       ├── scene.cpp
+    │       ├── state_map.cpp
+    │       ├── text.cpp
+    │       ├── time.cpp
+    │       ├── timer.cpp
+    │       └── translator.cpp
+    ├── include
+    │   ├── action.hpp
+    │   ├── arm.hpp
+    │   ├── background.hpp
+    │   ├── boss.hpp
+    │   ├── button.hpp
+    │   ├── clown.hpp
+    │   ├── dark_girl.hpp
+    │   ├── enemy.hpp
+    │   ├── fighter.hpp
+    │   ├── fox.hpp
+    │   ├── game_event.hpp
+    │   ├── game.hpp
+    │   ├── game_object_factory.hpp
+    │   ├── globals.hpp
+    │   ├── goop.hpp
+    │   ├── hud_fox.hpp
+    │   ├── hud_girl.hpp
+    │   ├── level_factory.hpp
+    │   ├── little_girl.hpp
+    │   ├── music_player.hpp
+    │   ├── platform.hpp
+    │   ├── scorpion.hpp
+    │   ├── select_arrow.hpp
+    │   ├── spider.hpp
+    │   ├── star.hpp
+    │   └── uncle.hpp
+    ├── LICENSE.md
+    ├── README.md
+    ├── rpm
+    │   ├── mindscape.spec
+    │   └── packager.sh
+    ├── src
+    │   ├── action.cpp
+    │   ├── arm.cpp
+    │   ├── background.cpp
+    │   ├── boss.cpp
+    │   ├── button.cpp
+    │   ├── clown.cpp
+    │   ├── dark_girl.cpp
+    │   ├── enemy.cpp
+    │   ├── fighter.cpp
+    │   ├── fox.cpp
+    │   ├── game_object_factory.cpp
+    │   ├── goop.cpp
+    │   ├── hud_fox.cpp
+    │   ├── hud_girl.cpp
+    │   ├── level_factory.cpp
+    │   ├── little_girl.cpp
+    │   ├── main.cpp
+    │   ├── music_player.cpp
+    │   ├── platform.cpp
+    │   ├── scorpion.cpp
+    │   ├── select_arrow.cpp
+    │   ├── spider.cpp
+    │   ├── star.cpp
+    │   └── uncle.cpp
+    └── Vagrantfile
