@@ -130,20 +130,20 @@
 **[[Voltar ao topo|Folha-de-Estilo]]**
 
 
-#### 2. Formatação NOK
+#### 2. Formatação 
 
 **2.1.** Usar TAB para indentar, com tamanho 4.
 
 ``` C++
     
     // Exemplo bom
-    string get_student_name(){
+    string get_student_name() {
         return student_name;
     }
 
     // Exemplo ruim
-    string get_student_name(){
-        return student_name;
+    string get_student_name() {
+    return student_name;
     }
 ```
 
@@ -209,17 +209,17 @@
 
 ```
 
-**2.4.** A chave de abertura de um método, loop ou estrutura condicional, deve estar na mesma linha, e a chave de fechamento deve estar um nível atrás do código.
+**2.4.** A chave de abertura de um método, loop ou estrutura condicional, deve estar na mesma linha com um espaço da função, e a chave de fechamento deve estar um nível atrás do código.
 
 ``` C++
 
     // Exemplo bom
-     std::list<Group> getClassGroups(){
+    std::list<Group> get_class_groups() {
         return groups;
     }
 
     // Exemplo ruim
-     std::list<Group> getClassGroups()
+    std::list<Group> get_class_groups()
     {
         return groups;
     }
@@ -231,13 +231,13 @@
 ``` C++
     
     // Exemplo bom
-    void setClassIdOwner(int idOwner){
-        this.idOwner = idOwner;
+    void set_class_id_owner(int id_owner) {
+        this.id_owner = id_owner;
     }
 
     // Exemplo ruim
-    void setClassIdOwner(int idOwner){
-        this.idOwner=idOwner;
+    void set_class_id_owner(int id_owner) {
+        this.id_owner=id_owner;
     }
 
 ```
@@ -247,12 +247,12 @@
 ``` C++
 
     // Exemplo bom
-    void setRate(int rate){
+    void set_rate(int rate) {
         this.rate = rate;
     }
 
     // Exemplo ruim
-    void setRate  ( int rate ) {
+    void set_rate  ( int rate ) {
         this.rate = rate;
     }
 
@@ -263,9 +263,9 @@
 ``` C++
 
     // Exemplo bom
-    for(i = 0; i < players.size(); i++){
-        for(int j = 0; j < players.size() - 1; j++){
-            if(player.get(j) > player.get(j + 1)){
+    for(i = 0; i < players.size(); i++) {
+        for(int j = 0; j < players.size() - 1; j++) {
+            if(player.get(j) > player.get(j + 1)) {
 	        Player auxiliarPlayer = player.get(j);
                 players.set(j, players.get(j+1));
 		players.set(j+1, auxiliarPlayer);
@@ -274,9 +274,9 @@
     }
 
     // Exemplo ruim
-    for(i = 0;i < players.size();i++){
-        for(int j = 0; j < players.size() - 1; j++){
-            if(player.get(j) > player.get(j + 1)){
+    for(i = 0;i < players.size();i++) {
+        for(int j = 0; j < players.size() - 1; j++) {
+            if(player.get(j) > player.get(j + 1)) {
 	        Player auxiliarPlayer = player.get(j);
                 players.set(j, players.get(j+1));
 		players.set(j+1, auxiliarPlayer);
@@ -284,38 +284,38 @@
 	}
     }
 ```
-**2.8.** Não deve haver espaços depois do nome do método e depois de `for`, `if`, `else if` e `switch`.
+**2.8.** Deve haver espaços depois do nome do método e depois de `for`, `if`, `else if` e `switch`.
 
 ``` C++
 
     // Exemplo bom
-    bool getUserLoginStatus(){
+    bool getUserLoginStatus() {
        bool isUserLoggedIn = false;
        LoginUtility loginUtility.getIntance();
 
-       if(loginUtility.hasUserLoggedIn()){
-            isUserLoggedIn = true;
-        }
-        else{
-            isUserLoggedIn = false;
-        }
+       if(loginUtility.hasUserLoggedIn()) {
+           isUserLoggedIn = true;
+       }
+       else {
+           isUserLoggedIn = false;
+       }
         
-        return isUserLoggedIn;
+       return isUserLoggedIn;
     }
 
     // Exemplo ruim
-    bool getUserLoginStatus () {
+    bool getUserLoginStatus(){
        bool isUserLoggedIn = false;
        LoginUtility loginUtility.getInstance();
 
-       if(loginUtility.hasUserLoggedIn()) {
+       if(loginUtility.hasUserLoggedIn()){
             isUserLoggedIn = true;
-        }
-        else {
+       }
+       else{
             isUserLoggedIn = false;
-        }
+       }
         
-        return isUserLoggedIn;
+       return isUserLoggedIn;
     }
 
 ```
@@ -378,22 +378,22 @@
 ``` C++
     
     // Exemplo bom
-    string convertStudentToJson(Student studentToSave) {
-        JSONStringer studentJson = new JSONStringer();
+    string convertStudentToJson(Student student_to_save) {
+        JSONStringer student_json = new JSONStringer();
         try {
-            studentJson.object()
-               .key("id").value(studentToSave.getId())
-               .key("name").value(studentToSave.getName())
-               .key("institution").value(studentToSave.getInstitution())
-               .key("rate").value(studentToSave.getRate())
-               .key("group").value(studentToSave.getGroup())
-               .key("class").value(studentToSave.getClass())
-               .key("photoPath").value(studentToSave.getPhotoPath())
-               .endObject();
+            student_json.object()
+               .key("id").value(student_to_save.getId())
+               .key("name").value(student_to_save.getName())
+               .key("institution").value(student_to_save.getInstitution())
+               .key("rate").value(student_to_save.getRate())
+               .key("group").value(student_to_save.getGroup())
+               .key("class").value(student_to_save.getClass())
+               .key("photoPath").value(student_to_save.getPhotoPath())
+               .end_object();
         } catch (JSONException e) {
             e.printStackTrace();
         }
-        return studentJson.toString();
+        return student_json.toString();
     }
 ```
 
