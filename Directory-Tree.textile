@@ -1,3 +1,8 @@
+Para a maior organização do grupo e com propositor de evitar conflitos, segue abaixo uma arvore dos arquivos do jogo onde cada integrante do grupo deve colocar seu nome na frente entre parenteses"()" para indicar que ira editar o arquivo de acordo com a folha de estilo.
+Ex:  ├── animation.hpp (Victor)
+
+/***********************************************************************************************************************************************************/
+
 mindscape
     ├── CMakeLists.txt
     ├── control.sh
