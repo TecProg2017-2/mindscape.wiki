@@ -12,12 +12,12 @@
 
 #### 1. Nomeação
 
-**1.1.** Usar camelCase para nomear atributos.
+**1.1.** Usar snake_case para nomear atributos.
 
 ``` C++
 
     // Exemplo bom
-    string studentName;
+    string student_name;
   
 
     // Exemplo ruim
@@ -25,13 +25,13 @@
 
 ```
 
-**1.2.** Usar camelCase para nomear métodos e parâmetros.
+**1.2.** Usar snake_case para nomear métodos e parâmetros.
 
 ``` C++
 
     // Exemplo bom
-    void setStudentName(int studentName){
-        this.studentName = studentName;
+    void set_student_name(int student_name){
+        this.student_name = student_name;
     }
 
     // Exemplo ruim
@@ -45,17 +45,17 @@
 ``` C++
 
     // Exemplo bom
-    private void registerUser(User user){
-        UserDAO userDAO = new UserDAO();
+    private void register_user(User user){
+        UserDAO user_DAO = new UserDAO();
 
-        userDAO.saveUser(user);
+        user_DAO.save_user(user);
     }
 
     // Exemplo ruim
-    private void userRegistration(User user){
-        UserDAO userDAO = new UserDAO();
+    private void user_registration(User user){
+        UserDAO user_DAO = new UserDAO();
 
-        userDAO.saveUser(user);
+        user_DAO.save_user(user);
     }
 
 ```
@@ -66,16 +66,14 @@
 
     // Exemplo bom
     class EventException : public Exception{
-        public EventException(string message){
-            super(message);
-        }
+        ...
+
     }
 
     // Exemplo ruim
     class eventexception : public Exception{
-        public EventException(string message){
-            super(message);
-        }
+        ...
+
     }
 ```
 
@@ -84,10 +82,10 @@
 ``` C++
 
     // Exemplo bom
-    string playButtonText;
+    string play_button_text;
 
     // Exemplo ruim
-    Button pBT;
+    Button pbt;
 
 ```
 
@@ -96,7 +94,7 @@
 ``` C++
 
     // Exemplo bom
-    Button playButton;
+    Button play_button;
 
     // Exemplo ruim
     Button b;
@@ -120,17 +118,17 @@
 ``` C++
 
     // Exemplo bom
-    string urlPost = https://google/api/save;
+    string url_post = https://google/api/save;
 
     // Exemplo ruim
-    string URLPost = https://google/api/save;
+    string URL_post = https://google/api/save;
 
 ```
 
 **[[Voltar ao topo|Folha-de-Estilo]]**
 
 
-#### 2. Formatação
+#### 2. Formatação NOK
 
 **2.1.** Usar TAB para indentar, com tamanho 4.
 
