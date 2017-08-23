@@ -154,11 +154,11 @@
     // Exemplo bom
     int img_flags = IMG_INIT_PNG;
 
-    if(SDL_Init(SDL_INIT_VIDEO|SDL_INIT_AUDIO) < 0) {
+    if (SDL_Init(SDL_INIT_VIDEO|SDL_INIT_AUDIO) < 0) {
         throw_error("SDL_Init");
     }
 
-    if(!(IMG_Init(IMG_INIT_PNG) & img_flags)) {
+    if (!(IMG_Init(IMG_INIT_PNG) & img_flags)) {
         throw_error("IMG_Init");
     }
 
@@ -178,9 +178,9 @@
 ``` C++
 
     // Exemplo bom
-    string convertStudentToJson(Student studentToSave){
+    string convertStudentToJson(Student studentToSave) {
         JSONStringer studentJson = new JSONStringer();
-        try{
+        try {
             studentJson.object()
                .key("id").value(studentToSave.getId())
                .key("name").value(studentToSave.getName())
@@ -190,7 +190,7 @@
                .key("class").value(studentToSave.getClass())
                .key("photoPath").value(studentToSave.getPhotoPath())
                .endObject();
-        }catch (JSONException e){
+        }catch (JSONException e) {
             e.printStackTrace();
         }
         return studentJson.toString();
