@@ -47,7 +47,7 @@ mindscape
     │   ├── CMakeLists.txt
     │   ├── include
     │   │   ├── animation.hpp
-    │   │   ├── audio.hpp
+    │   │   ├── audio.hpp (Arthur Diniz)
     │   │   ├── CMakeLists.txt
     │   │   ├── color.hpp
     │   │   ├── component.hpp
