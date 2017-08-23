@@ -64,7 +64,7 @@ mindscape
     │   │   ├── persistence_dat.hpp
     │   │   ├── persistence.hpp
     │   │   ├── persistence_map.hpp
-    │   │   ├── physics.hpp (Vitor Falcao)
+    │   │   ├── physics.hpp
     │   │   ├── scene.hpp
     │   │   ├── SDL2basics.hpp
     │   │   ├── state_map.hpp
@@ -80,12 +80,12 @@ mindscape
     │       ├── game.cpp
     │       ├── game_object.cpp (Vitor Falcão)
     │       ├── hitbox.cpp
-    │       ├── image.cpp
+    │       ├── image.cpp (Vitor Falcao)
     │       ├── keyboard_event.cpp
     │       ├── level.cpp
     │       ├── persistence_dat.cpp
     │       ├── persistence_map.cpp
-    │       ├── physics.cpp
+    │       ├── physics.cpp (Vitor Falcao)
     │       ├── scene.cpp
     │       ├── state_map.cpp
     │       ├── text.cpp
