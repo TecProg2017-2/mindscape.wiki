@@ -164,10 +164,10 @@
 
     // Exemplo ruim
     int img_flags = IMG_INIT_PNG;
-    if(SDL_Init(SDL_INIT_VIDEO|SDL_INIT_AUDIO) < 0) {
+    if (SDL_Init(SDL_INIT_VIDEO|SDL_INIT_AUDIO) < 0) {
         throw_error("SDL_Init");
     }
-    if(!(IMG_Init(IMG_INIT_PNG) & img_flags)) {
+    if (!(IMG_Init(IMG_INIT_PNG) & img_flags)) {
         throw_error("IMG_Init");
     }
 
@@ -263,9 +263,9 @@
 ``` C++
 
     // Exemplo bom
-    for(i = 0; i < players.size(); i++) {
-        for(int j = 0; j < players.size() - 1; j++) {
-            if(player.get(j) > player.get(j + 1)) {
+    for (i = 0; i < players.size(); i++) {
+        for (int j = 0; j < players.size() - 1; j++) {
+            if (player.get(j) > player.get(j + 1)) {
 	        Player auxiliarPlayer = player.get(j);
                 players.set(j, players.get(j+1));
 		players.set(j+1, auxiliarPlayer);
@@ -274,9 +274,9 @@
     }
 
     // Exemplo ruim
-    for(i = 0;i < players.size();i++) {
-        for(int j = 0; j < players.size() - 1; j++) {
-            if(player.get(j) > player.get(j + 1)) {
+    for (i = 0;i < players.size();i++) {
+        for (int j = 0; j < players.size() - 1; j++) {
+            if (player.get(j) > player.get(j + 1)) {
 	        Player auxiliarPlayer = player.get(j);
                 players.set(j, players.get(j+1));
 		players.set(j+1, auxiliarPlayer);
@@ -308,7 +308,7 @@
        bool isUserLoggedIn = false;
        LoginUtility loginUtility.getInstance();
 
-       if(loginUtility.hasUserLoggedIn()){
+       if (loginUtility.hasUserLoggedIn()){
             isUserLoggedIn = true;
        }
        else{
