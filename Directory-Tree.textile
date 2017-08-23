@@ -126,11 +126,11 @@ mindscape
     │   └── packager.sh
     ├── src
     │   ├── action.cpp (Vitor Falcao)
-    │   ├── arm.cpp (Vitor Falcao)
+    │   ├── arm.cpp
     │   ├── background.cpp
     │   ├── boss.cpp
     │   ├── button.cpp
-    │   ├── clown.cpp
+    │   ├── clown.cpp (Vitor Falcao)
     │   ├── dark_girl.cpp
     │   ├── enemy.cpp
     │   ├── fighter.cpp
