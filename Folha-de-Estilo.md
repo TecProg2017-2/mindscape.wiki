@@ -293,7 +293,7 @@
        bool isUserLoggedIn = false;
        LoginUtility loginUtility.getIntance();
 
-       if(loginUtility.hasUserLoggedIn()) {
+       if (loginUtility.hasUserLoggedIn()) {
            isUserLoggedIn = true;
        }
        else {
