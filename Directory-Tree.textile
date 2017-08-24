@@ -98,11 +98,11 @@ mindscape
     │   ├── background.hpp
     │   ├── boss.hpp (Victor Moura)
     │   ├── button.hpp
-    │   ├── clown.hpp
-    │   ├── dark_girl.hpp
-    │   ├── enemy.hpp
+    │   ├── clown.hpp (Victor Moura)
+    │   ├── dark_girl.hpp (Victor Moura)
+    │   ├── enemy.hpp (Victor Moura)
     │   ├── fighter.hpp
-    │   ├── fox.hpp
+    │   ├── fox.hpp (Victor Moura)
     │   ├── game_event.hpp
     │   ├── game.hpp
     │   ├── game_object_factory.hpp
