@@ -126,20 +126,20 @@ mindscape
     │   └── packager.sh
     ├── src
     │   ├── action.cpp (Vitor Falcao)
-    │   ├── arm.cpp
+    │   ├── arm.cpp (Bruna Pinos)
     │   ├── background.cpp
     │   ├── boss.cpp
     │   ├── button.cpp
     │   ├── clown.cpp (Vitor Falcao)
-    │   ├── dark_girl.cpp
+    │   ├── dark_girl.cpp (Bruna Pinos)
     │   ├── enemy.cpp
     │   ├── fighter.cpp
-    │   ├── fox.cpp
+    │   ├── fox.cpp (Bruna Pinos)
     │   ├── game_object_factory.cpp
-    │   ├── goop.cpp
-    │   ├── hud_fox.cpp
+    │   ├── goop.cpp (Bruna Pinos)
+    │   ├── hud_fox.cpp (Bruna Pinos)
     │   ├── hud_girl.cpp
-    │   ├── level_factory.cpp
+    │   ├── level_factory.cpp (Bruna Pinos)
     │   ├── little_girl.cpp
     │   ├── main.cpp
     │   ├── music_player.cpp
