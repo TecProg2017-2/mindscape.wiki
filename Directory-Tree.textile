@@ -56,7 +56,7 @@ mindscape
     │   │   ├── game.hpp
     │   │   ├── game_object.hpp
     │   │   ├── hitbox.hpp
-    │   │   ├── image.hpp
+    │   │   ├── image.hpp (Guilherme Augusto)
     │   │   ├── keyboard_event.hpp
     │   │   ├── level.hpp
     │   │   ├── observable.hpp
@@ -79,14 +79,14 @@ mindscape
     │       ├── event_handler.cpp
     │       ├── game.cpp
     │       ├── game_object.cpp (Vitor Falcão)
-    │       ├── hitbox.cpp
+    │       ├── hitbox.cpp (Guilherme Augusto)
     │       ├── image.cpp (Vitor Falcao)
     │       ├── keyboard_event.cpp
     │       ├── level.cpp
     │       ├── persistence_dat.cpp
     │       ├── persistence_map.cpp
     │       ├── physics.cpp (Vitor Falcao)
-    │       ├── scene.cpp
+    │       ├── scene.cpp (Guilherme Augusto)
     │       ├── state_map.cpp
     │       ├── text.cpp
     │       ├── time.cpp
@@ -138,14 +138,14 @@ mindscape
     │   ├── game_object_factory.cpp
     │   ├── goop.cpp (Bruna Pinos)
     │   ├── hud_fox.cpp (Bruna Pinos)
-    │   ├── hud_girl.cpp
+    │   ├── hud_girl.cpp (Guilherme Augusto)
     │   ├── level_factory.cpp (Bruna Pinos)
     │   ├── little_girl.cpp
     │   ├── main.cpp
     │   ├── music_player.cpp
-    │   ├── platform.cpp
+    │   ├── platform.cpp (Guilherme Augusto)
     │   ├── scorpion.cpp
-    │   ├── select_arrow.cpp
+    │   ├── select_arrow.cpp (Guilherme Augusto)
     │   ├── spider.cpp
     │   ├── star.cpp
     │   └── uncle.cpp
