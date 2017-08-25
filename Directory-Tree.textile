@@ -83,15 +83,15 @@ mindscape
     │       ├── image.cpp (Vitor Falcao)
     │       ├── keyboard_event.cpp
     │       ├── level.cpp
-    │       ├── persistence_dat.cpp
+    │       ├── persistence_dat.cpp (Victor Moura)
     │       ├── persistence_map.cpp
     │       ├── physics.cpp (Vitor Falcao)
     │       ├── scene.cpp (Guilherme Augusto)
     │       ├── state_map.cpp
     │       ├── text.cpp
     │       ├── time.cpp
-    │       ├── timer.cpp
-    │       └── translator.cpp
+    │       ├── timer.cpp (Victor Moura)
+    │       └── translator.cpp (Victor Moura)
     ├── include
     │   ├── action.hpp
     │   ├── arm.hpp
@@ -140,11 +140,11 @@ mindscape
     │   ├── hud_fox.cpp (Bruna Pinos)
     │   ├── hud_girl.cpp (Guilherme Augusto)
     │   ├── level_factory.cpp (Bruna Pinos)
-    │   ├── little_girl.cpp
+    │   ├── little_girl.cpp (Victor Moura)
     │   ├── main.cpp (Arthur Diniz)
-    │   ├── music_player.cpp
+    │   ├── music_player.cpp (Victor Moura)
     │   ├── platform.cpp (Guilherme Augusto)
-    │   ├── scorpion.cpp
+    │   ├── scorpion.cpp (Victor Moura)
     │   ├── select_arrow.cpp (Guilherme Augusto)
     │   ├── spider.cpp (Romeu Antunes)
     │   ├── star.cpp (Romeu Antunes)
