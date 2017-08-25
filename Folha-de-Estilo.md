@@ -341,7 +341,7 @@
 
 **3.2.** Os comentários devem ser escritos na mesma linguagem do código.
 
-**3.3.** Sempre deve ser usado `//` para comentários de uma linha e nunca  `/*` ... `*/`.
+**3.3.** Sempre deve ser usado `//` para comentários de uma linha e nunca  `/*` ... `*/`, alem disso os comentários não podem terminar com (ponto final).
 
 ``` C++
 
