@@ -129,7 +129,7 @@ mindscape
     │   ├── arm.cpp (Bruna Pinos)
     │   ├── background.cpp
     │   ├── boss.cpp
-    │   ├── button.cpp
+    │   ├── button.cpp (Arthur Diniz)
     │   ├── clown.cpp (Vitor Falcao)
     │   ├── dark_girl.cpp (Bruna Pinos)
     │   ├── enemy.cpp
@@ -141,7 +141,7 @@ mindscape
     │   ├── hud_girl.cpp (Guilherme Augusto)
     │   ├── level_factory.cpp (Bruna Pinos)
     │   ├── little_girl.cpp
-    │   ├── main.cpp
+    │   ├── main.cpp (Arthur Diniz)
     │   ├── music_player.cpp
     │   ├── platform.cpp (Guilherme Augusto)
     │   ├── scorpion.cpp
