@@ -8,6 +8,9 @@
 
 [4. Boas Práticas](#4-boas-práticas)
 
+[5. Assertivas](#5-assertivas)
+
+
 -----
 
 #### 1. Nomeação
@@ -396,4 +399,43 @@
         return student_json.toString();
     }
 ```
+
+#### 5. Assertivas
+
+**5.1.** Use assertivas para documentar e verificar  precondições  e pós-condições.
+```C++
+
+// Exemplo bom
+void copy_string_to_object(object* object, char* string) {
+    assert(object != NULL);
+    assert(object->my_string != NULL);
+    assert(string != NULL);
+    assert(object->string_lenght >= strlen(string);
+    strcpy(object->my_string, string);
+
+}
+
+// Exemplo ruim
+void copy_string_to_object(object* object, char* string) {
+    strcpy(object->my_string, string);
+
+}
+```
+
+
+**5.2.** Evitar incluir código executável em assertivas.
+```C++
+
+// Exemplo bom
+Player* spider
+assert(spider != NULL);
+
+
+// Exemplo ruim
+assert(spider->jump() != NULL);
+```
+
+
+
+
 
