@@ -50,12 +50,12 @@ mindscape
     │   │   ├── audio.hpp (Arthur Diniz)
     │   │   ├── CMakeLists.txt
     │   │   ├── color.hpp
-    │   │   ├── component.hpp
-    │   │   ├── event_handler.hpp
+    │   │   ├── component.hpp (Romeu Antunes)
+    │   │   ├── event_handler.hpp (Romeu Antunes)
     │   │   ├── event.hpp
     │   │   ├── game.hpp (Arthur Diniz)
     │   │   ├── game_object.hpp
-    │   │   ├── hitbox.hpp
+    │   │   ├── hitbox.hpp 
     │   │   ├── image.hpp (Guilherme Augusto)
     │   │   ├── keyboard_event.hpp
     │   │   ├── level.hpp
@@ -75,8 +75,8 @@ mindscape
     │   └── src
     │       ├── animation.cpp (Vitor Falcao)
     │       ├── audio.cpp (Arthur Diniz)
-    │       ├── component.cpp
-    │       ├── event_handler.cpp
+    │       ├── component.cpp (Romeu Antunes)
+    │       ├── event_handler.cpp (Romeu Antunes)
     │       ├── game.cpp (Arthur Diniz)
     │       ├── game_object.cpp (Vitor Falcão)
     │       ├── hitbox.cpp (Guilherme Augusto)
