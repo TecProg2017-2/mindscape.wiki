@@ -23,4 +23,4 @@
 
 |               Nome               |               Email               |                              GitHub                              |
 |:--------------------------------:|:---------------------------------:|:----------------------------------------------------------------:|
-|       Lucas de Araújo Martins       |     [lucasamartins456@gmail.com]()    |         @MartinsLucas         |
+|       Lucas de Araújo Martins       |     [lucasamartins456@gmail.com]()    |         [@MartinsLucas](https://github.com/MartinsLucas)         |
