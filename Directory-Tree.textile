@@ -53,7 +53,7 @@ mindscape
     │   │   ├── component.hpp
     │   │   ├── event_handler.hpp
     │   │   ├── event.hpp
-    │   │   ├── game.hpp
+    │   │   ├── game.hpp (Arthur Diniz)
     │   │   ├── game_object.hpp
     │   │   ├── hitbox.hpp
     │   │   ├── image.hpp (Guilherme Augusto)
@@ -74,10 +74,10 @@ mindscape
     │   │   └── translator.hpp
     │   └── src
     │       ├── animation.cpp (Vitor Falcao)
-    │       ├── audio.cpp
+    │       ├── audio.cpp (Arthur Diniz)
     │       ├── component.cpp
     │       ├── event_handler.cpp
-    │       ├── game.cpp
+    │       ├── game.cpp (Arthur Diniz)
     │       ├── game_object.cpp (Vitor Falcão)
     │       ├── hitbox.cpp (Guilherme Augusto)
     │       ├── image.cpp (Vitor Falcao)
