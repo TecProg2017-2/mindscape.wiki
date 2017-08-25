@@ -18,3 +18,9 @@
 |      Victor Correia de Moura     |     [mouracvictor@gmail.com]()    |         [@victorcmoura](https://github.com/victorcmoura)         |
 |        Vitor Falcão Costa        |     [vitorfhcosta@gmail.com]()    |             [@vitorfhc](https://github.com/vitorfhc)             |
 |      Romeu Carvalho Antunes      | [romeucarvalho2009@hotmail.com]() | [@RomeuCarvalhoAntunes](https://github.com/RomeuCarvalhoAntunes) |
+
+## Monitor
+
+|               Nome               |               Email               |                              GitHub                              |
+|:--------------------------------:|:---------------------------------:|:----------------------------------------------------------------:|
+|       Lucas de Araújo Martins       |     [lucasamartins456@gmail.com]()    |         --         |
