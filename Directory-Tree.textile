@@ -116,9 +116,9 @@ mindscape
     │   ├── platform.hpp
     │   ├── scorpion.hpp
     │   ├── select_arrow.hpp
-    │   ├── spider.hpp
-    │   ├── star.hpp
-    │   └── uncle.hpp
+    │   ├── spider.hpp (Romeu Antunes)
+    │   ├── star.hpp (Romeu Antunes)
+    │   └── uncle.hpp (Romeu Antues)
     ├── LICENSE.md
     ├── README.md
     ├── rpm
