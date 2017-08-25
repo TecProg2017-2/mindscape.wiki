@@ -146,7 +146,7 @@ mindscape
     │   ├── platform.cpp (Guilherme Augusto)
     │   ├── scorpion.cpp
     │   ├── select_arrow.cpp (Guilherme Augusto)
-    │   ├── spider.cpp
-    │   ├── star.cpp
-    │   └── uncle.cpp
+    │   ├── spider.cpp (Romeu Antunes)
+    │   ├── star.cpp (Romeu Antunes)
+    │   └── uncle.cpp (Romeu Antunes)
     └── Vagrantfile
