@@ -54,7 +54,7 @@ mindscape
     │   │   ├── event_handler.hpp (Romeu Antunes)
     │   │   ├── event.hpp
     │   │   ├── game.hpp (Arthur Diniz)
-    │   │   ├── game_object.hpp (Arthur Diniz)
+    │   │   ├── game_object.hpp
     │   │   ├── hitbox.hpp 
     │   │   ├── image.hpp (Guilherme Augusto)
     │   │   ├── keyboard_event.hpp
