@@ -57,7 +57,7 @@ mindscape
     │   │   ├── game_object.hpp
     │   │   ├── hitbox.hpp 
     │   │   ├── image.hpp (Guilherme Augusto)
-    │   │   ├── keyboard_event.hpp
+    │   │   ├── keyboard_event.hpp (Arthur Diniz)
     │   │   ├── level.hpp
     │   │   ├── observable.hpp
     │   │   ├── observer.hpp
@@ -81,14 +81,14 @@ mindscape
     │       ├── game_object.cpp (Vitor Falcão)
     │       ├── hitbox.cpp (Guilherme Augusto)
     │       ├── image.cpp (Vitor Falcao)
-    │       ├── keyboard_event.cpp
+    │       ├── keyboard_event.cpp (Arthur Diniz)
     │       ├── level.cpp
     │       ├── persistence_dat.cpp (Victor Moura)
     │       ├── persistence_map.cpp
     │       ├── physics.cpp (Vitor Falcao)
     │       ├── scene.cpp (Guilherme Augusto)
     │       ├── state_map.cpp
-    │       ├── text.cpp
+    │       ├── text.cpp (Arthur Diniz)
     │       ├── time.cpp
     │       ├── timer.cpp (Victor Moura)
     │       └── translator.cpp (Victor Moura)
