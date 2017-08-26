@@ -68,7 +68,7 @@ mindscape
     │   │   ├── scene.hpp
     │   │   ├── SDL2basics.hpp
     │   │   ├── state_map.hpp
-    │   │   ├── text.hpp
+    │   │   ├── text.hpp (Arthur Diniz)
     │   │   ├── time.hpp
     │   │   ├── timer.hpp
     │   │   └── translator.hpp
