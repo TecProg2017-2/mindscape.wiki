@@ -97,14 +97,14 @@ mindscape
     │   ├── arm.hpp
     │   ├── background.hpp
     │   ├── boss.hpp (Victor Moura)
-    │   ├── button.hpp
+    │   ├── button.hpp (Arthur Diniz)
     │   ├── clown.hpp (Victor Moura)
     │   ├── dark_girl.hpp (Victor Moura)
     │   ├── enemy.hpp (Victor Moura)
     │   ├── fighter.hpp
     │   ├── fox.hpp (Victor Moura)
     │   ├── game_event.hpp
-    │   ├── game.hpp
+    │   ├── game.hpp (Arthur Diniz)
     │   ├── game_object_factory.hpp
     │   ├── globals.hpp
     │   ├── goop.hpp
