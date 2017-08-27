@@ -84,12 +84,12 @@ mindscape
     │       ├── keyboard_event.cpp (Arthur Diniz)
     │       ├── level.cpp (Guilherme Lacerda)
     │       ├── persistence_dat.cpp (Victor Moura)
-    │       ├── persistence_map.cpp
+    │       ├── persistence_map.cpp (Guilherme Lacerda)
     │       ├── physics.cpp (Vitor Falcao)
     │       ├── scene.cpp (Guilherme Augusto)
-    │       ├── state_map.cpp
+    │       ├── state_map.cpp (Guilherme Lacerda)
     │       ├── text.cpp (Arthur Diniz)
-    │       ├── time.cpp
+    │       ├── time.cpp (Guilherme Lacerda)
     │       ├── timer.cpp (Victor Moura)
     │       └── translator.cpp (Victor Moura)
     ├── include
