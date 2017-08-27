@@ -55,7 +55,7 @@ mindscape
     │   │   ├── event.hpp
     │   │   ├── game.hpp (Arthur Diniz)
     │   │   ├── game_object.hpp (Guilherme Lacerda)
-    │   │   ├── hitbox.hpp 
+    │   │   ├── hitbox.hpp (Guilherme Augusto)
     │   │   ├── image.hpp (Guilherme Augusto)
     │   │   ├── keyboard_event.hpp (Arthur Diniz)
     │   │   ├── level.hpp
@@ -65,7 +65,7 @@ mindscape
     │   │   ├── persistence.hpp
     │   │   ├── persistence_map.hpp
     │   │   ├── physics.hpp
-    │   │   ├── scene.hpp
+    │   │   ├── scene.hpp (Guilherme Augusto)
     │   │   ├── SDL2basics.hpp
     │   │   ├── state_map.hpp
     │   │   ├── text.hpp (Arthur Diniz)
@@ -113,9 +113,9 @@ mindscape
     │   ├── level_factory.hpp
     │   ├── little_girl.hpp
     │   ├── music_player.hpp
-    │   ├── platform.hpp
+    │   ├── platform.hpp (Guilherme Augusto)
     │   ├── scorpion.hpp
-    │   ├── select_arrow.hpp
+    │   ├── select_arrow.hpp (Guilherme Augusto)
     │   ├── spider.hpp (Romeu Antunes)
     │   ├── star.hpp (Romeu Antunes)
     │   └── uncle.hpp (Romeu Antues)
