@@ -54,7 +54,7 @@ mindscape
     │   │   ├── event_handler.hpp (Romeu Antunes)
     │   │   ├── event.hpp
     │   │   ├── game.hpp (Arthur Diniz)
-    │   │   ├── game_object.hpp
+    │   │   ├── game_object.hpp (Guilherme Lacerda)
     │   │   ├── hitbox.hpp 
     │   │   ├── image.hpp (Guilherme Augusto)
     │   │   ├── keyboard_event.hpp (Arthur Diniz)
@@ -82,7 +82,7 @@ mindscape
     │       ├── hitbox.cpp (Guilherme Augusto)
     │       ├── image.cpp (Vitor Falcao)
     │       ├── keyboard_event.cpp (Arthur Diniz)
-    │       ├── level.cpp
+    │       ├── level.cpp (Guilherme Lacerda)
     │       ├── persistence_dat.cpp (Victor Moura)
     │       ├── persistence_map.cpp
     │       ├── physics.cpp (Vitor Falcao)
@@ -135,7 +135,7 @@ mindscape
     │   ├── enemy.cpp
     │   ├── fighter.cpp
     │   ├── fox.cpp (Bruna Pinos)
-    │   ├── game_object_factory.cpp
+    │   ├── game_object_factory.cpp (Guilherme Lacerda)
     │   ├── goop.cpp (Bruna Pinos)
     │   ├── hud_fox.cpp (Bruna Pinos)
     │   ├── hud_girl.cpp (Guilherme Augusto)
