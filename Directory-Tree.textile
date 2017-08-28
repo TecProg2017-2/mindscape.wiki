@@ -95,7 +95,7 @@ mindscape
     ├── include
     │   ├── action.hpp
     │   ├── arm.hpp (Guilherme Lacerda)
-    │   ├── background.hpp
+    │   ├── background.hpp (Guilherme Augusto)
     │   ├── boss.hpp (Victor Moura)
     │   ├── button.hpp (Arthur Diniz)
     │   ├── clown.hpp (Victor Moura)
@@ -111,8 +111,8 @@ mindscape
     │   ├── hud_fox.hpp
     │   ├── hud_girl.hpp
     │   ├── level_factory.hpp
-    │   ├── little_girl.hpp
-    │   ├── music_player.hpp
+    │   ├── little_girl.hpp (Guilherme Augusto)
+    │   ├── music_player.hpp (Guilherme Augusto)
     │   ├── platform.hpp (Guilherme Augusto)
     │   ├── scorpion.hpp
     │   ├── select_arrow.hpp (Guilherme Augusto)
@@ -127,7 +127,7 @@ mindscape
     ├── src
     │   ├── action.cpp (Vitor Falcao)
     │   ├── arm.cpp (Bruna Pinos)
-    │   ├── background.cpp
+    │   ├── background.cpp (Guilherme Augusto)
     │   ├── boss.cpp
     │   ├── button.cpp (Arthur Diniz)
     │   ├── clown.cpp (Vitor Falcao)
