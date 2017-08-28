@@ -1,19 +1,22 @@
-#### 0. Sumário
+### 0. Sumário
 
 [1. Nomeação](#1-nomeação)
 
 [2. Formatação](#2-formatação)
-    
+
 [3. Comentários](#3-comentários)
+* [3.1 Rotinas](#31-rotinas)
+* [3.2 Classes](#32-classes)
+* [3.3 Arquivos](#33-arquivos)
+* [3.4 Programas](#34-programas)
 
 [4. Boas Práticas](#4-boas-práticas)
-
 [5. Assertivas](#5-assertivas)
 
 
 -----
 
-#### 1. Nomeação
+### 1. Nomeação
 
 **1.1.** Usar snake_case para nomear atributos.
 
@@ -132,8 +135,8 @@
 
 **[[Voltar ao topo|Folha-de-Estilo]]**
 
-
-#### 2. Formatação 
+-----
+### 2. Formatação 
 
 **2.1.** Usar TAB para indentar, com tamanho 4.
 
@@ -326,9 +329,13 @@
 
 **[[Voltar ao topo|Folha-de-Estilo]]**
 
-#### 3. Comentários
+-----
+### 3. Comentários
 
-**3.1.** Os comentários devem ter a mesma indentação do código.
+#### 3.1 Rotinas
+
+
+**3.1.1.** Os comentários devem ter a mesma indentação do código.
 
 ``` C++
     
@@ -342,27 +349,140 @@
 
 ```
 
-**3.2.** Os comentários devem ser escritos na mesma linguagem do código.
+**3.1.2.** Os comentários devem ser escritos em ingles.
 
-**3.3.** Sempre deve ser usado `//` para comentários de uma linha e nunca  `/*` ... `*/`, alem disso os comentários não podem terminar com (ponto final).
+``` C++
+    
+    // Exemplo bom
+    // Create an component and add it to game class.
+        game.add_component(Component one);
+
+
+    // Exemplo ruim
+    // Cria um componente e adiciona a classe jogo.
+        game.add_component(Component one);
+
+```
+
+**3.1.3.** Sempre deve ser usado `//` para comentários de uma linha e nunca  `/*` ... `*/`, alem disso os comentários **não podem terminar com (ponto final)** e devem **começar com letra maiúscula**.
 
 ``` C++
 
     // Exemplo bom
-    //File: Game.cpp
-    //Purpose: Contains methods to game class' management
+    // File: Game.cpp
+    // Purpose: Contains methods to game class' management
 
     // Exemplo ruim
     /**
-    * File: Game.cpp
-    * Purpose: Contains methods to game class' management
+    *  File: Game.cpp
+    *  Purpose: Contains methods to game class' management
     */
+```
+
+**3.1.4.** Comentários de rotina/métodos, devem estar acima do método e perto do mesmo.Na primeira linha deve conter um resumo do código explicando oque esse método faz no contexto do jogo.
+
+``` C++
+
+    // Exemplo bom
+    //Resumo do codigo(oque esse metodo faz no contexto do jogo
+    //porque
+    codigo
+
+    // Exemplo ruim
+    
+```
+
+**3.1.5.** Os parâmetros de entrada e de saída devem ser distinguidos.
+
+``` C++
+
+    // Exemplo bom
+    
+
+    // Exemplo ruim
+    
+```
+
+**3.1.6.** Usar javadoc para documentar o código .
+
+``` C++
+
+    // Exemplo bom
+    
+
+    // Exemplo ruim
+    
+```
+
+**3.1.7.** Documentar a origem dos algoritmos utilizados .
+
+``` C++
+
+    // Exemplo bom
+    
+
+    // Exemplo ruim
+    
+```
+
+#### Arquivos
+**3.2.1.** **Arquivos** Descrever no inicio o proposito e conteúdo do arquivo .
+
+``` C++
+
+    // Exemplo bom
+    
+
+    // Exemplo ruim
+    
+```
+
+**3.2.2.** Incluir avisos legais no inicio do arquivo caso tiver.
+
+``` C++
+
+    // Exemplo bom
+    
+
+    // Exemplo ruim
+    
+```
+
+#### Classes
+**3.3.1.** Deve ser descrito a abordagem de projeto utilizada.
+
+``` C++
+    // Exemplo bom
+    // Exemplo ruim
+    
+```
+**3.3.2.** Deve ser descrito as limitações, suposições de uso.
+
+``` C++
+    // Exemplo bom
+    // Exemplo ruim
+    
+```
+
+```
+**3.3.3.** **Classes** Não documentar detalhes de implementação na interface.
+
+``` C++
+    // Exemplo bom
+    // Exemplo ruim
+    
+```
+
+**3.4.1.** **Programas** 
+```
+//TODO
 ```
 
 
 **[[Voltar ao topo|Folha-de-Estilo]]**
 
-#### 4. Boas Práticas
+-----
+### 4. Boas Práticas
 
 **4.1.** Use constantes ao invés de números e strings mágicas.
 
@@ -400,7 +520,8 @@
     }
 ```
 
-#### 5. Assertivas
+-----
+### 5. Assertivas
 
 **5.1.** Use assertivas para documentar e verificar  precondições  e pós-condições.
 ```C++
