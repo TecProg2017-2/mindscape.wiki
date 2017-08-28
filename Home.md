@@ -2,14 +2,13 @@
 
 ![menu_screen_2](https://user-images.githubusercontent.com/18364727/29680817-281e70aa-88dc-11e7-8f12-70bc5434622a.png)
 
-<p align="justify"> &emsp;&emsp; Wiki dedicada a documentação acerca da aplicação de métodos de Técnica de Programação no jogo MindScape.</p>
+<p align="justify"> &emsp;&emsp; Wiki dedicated to documentation and programming techniques methods applied to the game MindScape.</p>
 
->Repositório Oficial do <b>MindScape</b>. Disponível em: <a href="https://github.com/mind-scape/mindscape" target="_blank">https://github.com/mind-scape/mindscape</a>. Acesso em: 24 ago. 2017;
+>Official <b>MindScape's</b> repository. Available in: <a href="https://github.com/mind-scape/mindscape" target="_blank">https://github.com/mind-scape/mindscape</a>. Accessed in: August 24 2017;
 
+## Team
 
-## Equipe
-
-|               Nome               |               Email               |                              GitHub                              |
+|               Name               |               Email               |                              GitHub                              |
 |:--------------------------------:|:---------------------------------:|:----------------------------------------------------------------:|
 |       Arthur Barbosa Diniz       |     [arthurbdiniz@gmail.com]()    |         [@arthurbdiniz](https://github.com/arthurbdiniz)         |
 |      Bruna Pinos de Oliveira     |     [bruna.pinos@gmail.com]()     |           [@brunapinos](https://github.com/brunapinos)           |
@@ -21,6 +20,6 @@
 
 ## Monitor
 
-|               Nome               |               Email               |                              GitHub                              |
+|               Name               |               Email               |                              GitHub                              |
 |:--------------------------------:|:---------------------------------:|:----------------------------------------------------------------:|
 |       Lucas de Araújo Martins       |     [lucasamartins456@gmail.com]()    |         [@MartinsLucas](https://github.com/MartinsLucas)         |
