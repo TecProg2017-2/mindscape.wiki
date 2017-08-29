@@ -14,6 +14,8 @@
 
 [5. Assertivas](#5-assertivas)
 
+[5. Log]()
+
 
 -----
 
