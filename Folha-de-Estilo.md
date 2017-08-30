@@ -337,7 +337,6 @@
 
 #### 3.1 Rotinas
 
-
 **3.1.1.** Os comentários devem ter a mesma indentação do código.
 
 ``` C++
@@ -358,12 +357,12 @@
     
     // Exemplo bom
     // Create an component and add it to game class.
-        game.add_component(Component one);
+    game.add_component(Component one);
 
 
     // Exemplo ruim
     // Cria um componente e adiciona a classe jogo.
-        game.add_component(Component one);
+    game.add_component(Component one);
 
 ```
 
@@ -382,7 +381,7 @@
     */
 ```
 
-**3.1.4.** Comentários de rotina/métodos, devem estar acima do método e perto do mesmo.Na primeira linha deve conter um resumo do código explicando oque esse método faz no contexto do jogo.
+**3.1.4.** Comentários de rotinas, devem estar acima do método e perto do mesmo. Na primeira linha deve conter um resumo do código explicando oque esse método faz no contexto do jogo e na segunda linha explicando o porque do trecho de código.
 
 ``` C++
 
@@ -392,10 +391,12 @@
     codigo
 
     // Exemplo ruim
+    codigo
+
     
 ```
 
-**3.1.5.** Os parâmetros de entrada e de saída devem ser distinguidos.
+**3.1.6.** Usar javadoc/doxygen para documentar o código .
 
 ``` C++
 
@@ -406,23 +407,11 @@
     
 ```
 
-**3.1.6.** Usar javadoc para documentar o código .
+**3.1.7.** Documentar a origem dos algoritmos utilizados se tiver.
 
 ``` C++
 
     // Exemplo bom
-    
-
-    // Exemplo ruim
-    
-```
-
-**3.1.7.** Documentar a origem dos algoritmos utilizados .
-
-``` C++
-
-    // Exemplo bom
-    
 
     // Exemplo ruim
     
@@ -481,6 +470,71 @@
 //TODO
 ```
 
+
+**3.5.1.** **Variaveis** Caso uma linha seja extremamente complicada ou já ocorreu um erro posteriormente nela deve conter um comentário de uma linha explicando a mesma com um espaço do final do código.
+```
+    // Exemplo bom
+    int insert_pos = 0; // position to insert element in sorted part of array
+
+    // Exemplo ruim
+    int insert_pos = 0;
+```
+
+**3.6.1.** **Paragrafos** Caso exita um grupo de linhas de código, documentar com uma ou duas linhas sobre a intenção do bloco.
+```
+    // Exemplo bom
+    // swap the roots
+    oldRoot = root[0];
+    root[0] = root[1];
+    root[1] = oldRoot;
+
+    // Exemplo ruim
+    oldRoot = root[0];
+    root[0] = root[1];
+    root[1] = oldRoot;
+```
+
+**3.7.1.** **Estrutura de controle** Para estruturas de decisão como **if** e **case**, pode-se comentar o motivo da decisão e um resumo do resultado obtido.
+```
+    // Exemplo bom
+    if (*inputString != END_OF_STRING) {
+    // read past comma and subsequent blanks to get to the next input field
+        inputString++;
+    }
+   
+
+    // Exemplo ruim
+    if (*inputString != END_OF_STRING) {
+        inputString++;
+    }
+    
+```
+
+**3.7.2.** **Estrutura de controle** Comentar final das estruturas de controle, principalmente quando são loops muito longos.
+```
+    // Exemplo bom
+    if (*inputString != END_OF_STRING) {
+    // read past comma and subsequent blanks to get to the next input field
+        inputString++;
+
+        while ((*inputString == ' ') && (*inputString != END_OF_STRING)) {
+            inputString++;
+        }
+    } // if -- at end of string
+
+   
+
+    // Exemplo ruim
+    if (*inputString != END_OF_STRING) {
+    // read past comma and subsequent blanks to get to the next input field
+        inputString++;
+
+        while ((*inputString == ' ') && (*inputString != END_OF_STRING)) {
+            inputString++;
+        }
+    } 
+    
+```
 
 **[[Voltar ao topo|Folha-de-Estilo]]**
 
