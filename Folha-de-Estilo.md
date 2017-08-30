@@ -456,7 +456,7 @@
     
 ```
 
-```
+
 **3.3.3.** **Classes** Não documentar detalhes de implementação na interface.
 
 ``` C++
@@ -466,13 +466,13 @@
 ```
 
 **3.4.1.** **Programas** 
-```
+```C++
 //TODO
 ```
 
 
 **3.5.1.** **Variaveis** Caso uma linha seja extremamente complicada ou já ocorreu um erro posteriormente nela deve conter um comentário de uma linha explicando a mesma com um espaço do final do código.
-```
+```C++
     // Exemplo bom
     int insert_pos = 0; // position to insert element in sorted part of array
 
@@ -481,7 +481,7 @@
 ```
 
 **3.6.1.** **Paragrafos** Caso exita um grupo de linhas de código, documentar com uma ou duas linhas sobre a intenção do bloco.
-```
+```C++
     // Exemplo bom
     // swap the roots
     oldRoot = root[0];
@@ -495,7 +495,7 @@
 ```
 
 **3.7.1.** **Estrutura de controle** Para estruturas de decisão como **if** e **case**, pode-se comentar o motivo da decisão e um resumo do resultado obtido.
-```
+```C++
     // Exemplo bom
     if (*inputString != END_OF_STRING) {
     // read past comma and subsequent blanks to get to the next input field
@@ -511,7 +511,7 @@
 ```
 
 **3.7.2.** **Estrutura de controle** Comentar final das estruturas de controle, principalmente quando são loops muito longos.
-```
+```C++
     // Exemplo bom
     if (*inputString != END_OF_STRING) {
     // read past comma and subsequent blanks to get to the next input field
