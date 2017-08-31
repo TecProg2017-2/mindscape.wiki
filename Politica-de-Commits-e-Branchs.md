@@ -27,3 +27,17 @@ StyleSheet-GuilhermeLacerda
 [STYLE SHEET] Apply technique 1 and 2
 ```
 
+# Pull Requests
+-----
+* 
+```
+Nome da Tecnica - Nome do Aluno
+Comentario: GIF
+
+
+```
+* Exemplo:
+```
+StyleSheet - Victor Moura
+```
+![](https://media3.giphy.com/media/Hw8vYF4DNRCKY/giphy.gif)
