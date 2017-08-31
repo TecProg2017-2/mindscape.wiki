@@ -1,4 +1,4 @@
-### 0. Sumário
+## 0. Sumário
 
 [1. Nomeação](#1-nomeação)
 
@@ -19,7 +19,7 @@
 
 -----
 
-### 1. Nomeação
+## 1. Nomeação
 
 **1.1.** Usar snake_case para nomear atributos.
 
@@ -139,7 +139,7 @@
 **[[Voltar ao topo|Folha-de-Estilo]]**
 
 -----
-### 2. Formatação 
+## 2. Formatação 
 
 **2.1.** Usar TAB para indentar, com tamanho 4.
 
@@ -333,9 +333,10 @@
 **[[Voltar ao topo|Folha-de-Estilo]]**
 
 -----
-### 3. Comentários
+## 3. Comentários
 
-#### 3.1 Rotinas
+
+### 3.1 Geral
 
 **3.1.1.** Os comentários devem ter a mesma indentação do código.
 
@@ -356,12 +357,12 @@
 ``` C++
     
     // Exemplo bom
-    // Create an component and add it to game class.
+    // Create an component and add it to game class
     game.add_component(Component one);
 
 
     // Exemplo ruim
-    // Cria um componente e adiciona a classe jogo.
+    // Cria um componente e adiciona a classe jogo
     game.add_component(Component one);
 
 ```
@@ -381,40 +382,18 @@
     */
 ```
 
-**3.1.4.** Comentários de rotinas, devem estar acima do método e perto do mesmo. Na primeira linha deve conter um resumo do código explicando oque esse método faz no contexto do jogo e na segunda linha explicando o porque do trecho de código.
 
-``` C++
-
-    // Exemplo bom
-    /* Resumo do codigo(oque esse metodo faz no contexto do jogo
-    *  Porque
-    *  @param player: ahgsdjahsd
-    *  @param x: ahsgdkasjd
-    *  @return descrever o retorno ( se a funcao for void descreva como "void") 
-    */ 
-    move_x(Player player, x); 
-
-
-    // Exemplo ruim
-    codigo
-
-    
-```
-
-
-
-
-
-#### Arquivos
+### 3.2 Arquivos
 **3.2.1.** **Arquivos** Descrever no inicio o proposito e conteúdo do arquivo .
 
 ``` C++
 
     // Exemplo bom
-    /* File: Game.cpp
+    /** 
+    * File: Game.cpp
     * Purpose: Contains methods to game class' management
     * License
-    */
+    **/
 
     // Exemplo ruim
     // VOID
@@ -424,15 +403,16 @@
 
 
 
-#### Classes
+### 3.3 Classes
 **3.3.1.** Deve ser descrito a abordagem de projeto utilizada, suas limitações, suposicoes de uso.
 
 ``` C++
-    /* Exemplo bom
+    // Exemplo bom
+    /** 
     * Abordagem de projeto
     * Limitações: "", ""
     * Suposições de uso
-    */
+    **/
     class Game {
 
     }
@@ -446,7 +426,7 @@
 ```
 
 
-**3.3.2.** **Classes** Não documentar detalhes de implementação na interface.
+**3.3.2.** Não documentar detalhes de implementação na interface.
 
 ``` C++
     // Exemplo bom
@@ -454,22 +434,24 @@
     
 ```
 
-**3.4.1.** **Programas** 
+### 3.4 Programas
+**3.4.1.** 
 ```C++
 //TODO
 ```
 
-
-**3.5.1.** **Variaveis** Caso uma linha seja extremamente complicada ou já ocorreu um erro posteriormente nela deve conter um comentário de uma linha explicando a mesma com um espaço do final do código.
+### 3.5 Variáveis
+**3.5.1.** Caso uma linha seja extremamente complicada ou já ocorreu um erro posteriormente nela deve conter um comentário de uma linha explicando a mesma com um espaço do final do código.
 ```C++
     // Exemplo bom
-    int insert_pos = 0; // Position to insert element in sorted part of array.
+    int insert_pos = 0; // Position to insert element in sorted part of array
 
     // Exemplo ruim
     int insert_pos = 0;
 ```
 
-**3.6.1.** **Paragrafos** Caso exita um grupo de linhas de código, documentar com uma ou duas linhas sobre a intenção do bloco.
+### 3.6 Parágrafos
+**3.6.1.** Caso exita um grupo de linhas de código, documentar com uma ou duas linhas sobre a intenção do bloco.
 ```C++
     // Exemplo bom
     // Swap the roots
@@ -483,7 +465,8 @@
     root[1] = oldRoot;
 ```
 
-**3.7.1.** **Estrutura de controle** Para estruturas de decisão como **if** e **case**, pode-se comentar o motivo da decisão e um resumo do resultado obtido.
+### 3.7 Estrutura de Controle
+**3.7.1.** Estruturas de decisão como **if** e **case**, pode-se comentar o motivo da decisão e um resumo do resultado obtido.
 ```C++
     // Exemplo bom
     if (*inputString != END_OF_STRING) {
@@ -499,7 +482,7 @@
     
 ```
 
-**3.7.2.** **Estrutura de controle** Comentar final das estruturas de controle, principalmente quando são loops muito longos.
+**3.7.2.** Comentar final das estruturas de controle, principalmente quando são loops muito longos.
 ```C++
     // Exemplo bom
     if (*inputString != END_OF_STRING) {
@@ -524,11 +507,32 @@
     } 
     
 ```
+### 3.8.Rotinas
+**3.8.1.** Devem estar acima do método e perto do mesmo. Na primeira linha deve conter um resumo do código explicando oque esse método faz no contexto do jogo e na segunda linha explicando o porque do trecho de código.
+
+``` C++
+
+    // Exemplo bom
+    /**
+    *  Resumo do código(oque esse método faz no contexto do jogo
+    *  Porque
+    *  @param player: ahgsdjahsd
+    *  @param x: ahsgdkasjd
+    *  @return descrever o retorno ( se a funcao for void descreva como "void") 
+    **/ 
+    move_x(Player player, x); 
+
+
+    // Exemplo ruim
+    codigo
+
+```
+
 
 **[[Voltar ao topo|Folha-de-Estilo]]**
 
 -----
-### 4. Boas Práticas
+## 4. Boas Práticas
 
 **4.1.** Use constantes ao invés de números e strings mágicas.
 
@@ -567,7 +571,7 @@
 ```
 
 -----
-### 5. Assertivas
+## 5. Assertivas
 
 **5.1.** Use assertivas para documentar e verificar  precondições  e pós-condições.
 ```C++
