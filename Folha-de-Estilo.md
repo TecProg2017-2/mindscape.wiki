@@ -384,7 +384,7 @@
 
 
 ### 3.2 Arquivos
-**3.2.1.** **Arquivos** Descrever no inicio o proposito e conteúdo do arquivo .
+**3.2.1.** Descrever no inicio o nome do arquivo, a licença, proposito e conteúdo do arquivo .
 
 ``` C++
 
@@ -392,7 +392,14 @@
     /** 
     * File: Game.cpp
     * Purpose: Contains methods to game class' management
-    * License
+    * 
+    * MIT License
+    * Copyright (c) 2017 MindScape
+    *
+    * THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE 
+    * WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR 
+    * COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR 
+    * OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
     **/
 
     // Exemplo ruim
