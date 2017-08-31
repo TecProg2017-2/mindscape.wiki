@@ -28,7 +28,7 @@ Selecione qual branch do repositório escolhido anteriormente será pega para fa
 ![3](https://user-images.githubusercontent.com/18387694/29943484-0166411a-8e70-11e7-9549-ec2d76bdc6ca.png)
 
 ## Passo 4
-* Confira se os arquivos da branch escolhida estao **OK** e verifique se não ocorreu conflito com a branch de destino. Agora basta clicar em **Pull Request**
+* Confira se os arquivos da branch escolhida estao **OK** e verifique se não ocorreu conflito com a branch de destino. Agora basta clicar em **Create Pull Request**
 ![4](https://user-images.githubusercontent.com/18387694/29943481-0139f5b0-8e70-11e7-90cf-9e4b977feffe.png)
 
 ## Passo 5 
