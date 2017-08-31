@@ -1,8 +1,8 @@
-**Número da _Sprint_**: 1
+**Número da _Sprint_**: 2
 
-**Data de Início**: 21/08/2017
+**Data de Início**: 28/08/2017
 
-**Data de Término**: 28/08/2017
+**Data de Término**: 11/09/2017
 
 **Duração**: Duas semana
 
