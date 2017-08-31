@@ -1,4 +1,3 @@
-# Commits
 
 * Os commits devem ser feitos como o **modelo** abaixo:
 ```
