@@ -5,10 +5,16 @@
 [2. Formatação](#2-formatação)
 
 [3. Comentários](#3-comentários)
-* [3.1 Rotinas](#31-rotinas)
-* [3.2 Classes](#32-classes)
-* [3.3 Arquivos](#33-arquivos)
+* [3.1 Geral](#31-geral)
+* [3.2 Arquivos](#32-arquivos)
+* [3.3 Classes](#33-classes)
 * [3.4 Programas](#34-programas)
+* [3.5 Variáveis](#35-variáveis)
+* [3.6 Parágrafos](#36-parágrafos)
+* [3.7 Estrutura de Controle](#37-estrutura-de-controle)
+* [3.8 Rotinas](#38-rotinas)
+
+
 
 [4. Boas Práticas](#4-boas-práticas)
 
@@ -514,7 +520,7 @@
     } 
     
 ```
-### 3.8.Rotinas
+### 3.8 Rotinas
 **3.8.1.** Devem estar acima do método e perto do mesmo. Na primeira linha deve conter um resumo do código explicando oque esse método faz no contexto do jogo e na segunda linha explicando o porque do trecho de código.
 
 ``` C++
