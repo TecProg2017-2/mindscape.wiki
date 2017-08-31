@@ -140,8 +140,6 @@
 
 ```
 
-
-
 **[[Voltar ao topo|Folha-de-Estilo]]**
 
 -----
@@ -583,6 +581,8 @@
     }
 ```
 
+**[[Voltar ao topo|Folha-de-Estilo]]**
+
 -----
 ## 5. Assertivas
 
@@ -619,6 +619,7 @@ assert(spider != NULL);
 assert(spider->jump() != NULL);
 ```
 
+**[[Voltar ao topo|Folha-de-Estilo]]**
 
 
 
