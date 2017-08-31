@@ -386,9 +386,14 @@
 ``` C++
 
     // Exemplo bom
-    //Resumo do codigo(oque esse metodo faz no contexto do jogo
-    //porque
-    codigo
+    /* Resumo do codigo(oque esse metodo faz no contexto do jogo
+    *  Porque
+    *  @param player: ahgsdjahsd
+    *  @param x: ahsgdkasjd
+    *  @return descrever o retorno ( se a funcao for void descreva como "void") 
+    */ 
+    move_x(Player player, x); 
+
 
     // Exemplo ruim
     codigo
@@ -396,26 +401,9 @@
     
 ```
 
-**3.1.6.** Usar javadoc/doxygen para documentar o código .
 
-``` C++
 
-    // Exemplo bom
-    
 
-    // Exemplo ruim
-    
-```
-
-**3.1.7.** Documentar a origem dos algoritmos utilizados se tiver.
-
-``` C++
-
-    // Exemplo bom
-
-    // Exemplo ruim
-    
-```
 
 #### Arquivos
 **3.2.1.** **Arquivos** Descrever no inicio o proposito e conteúdo do arquivo .
@@ -423,41 +411,42 @@
 ``` C++
 
     // Exemplo bom
-    
+    /* File: Game.cpp
+    * Purpose: Contains methods to game class' management
+    * License
+    */
 
     // Exemplo ruim
+    // VOID
+
     
 ```
 
-**3.2.2.** Incluir avisos legais no inicio do arquivo caso tiver.
 
-``` C++
-
-    // Exemplo bom
-    
-
-    // Exemplo ruim
-    
-```
 
 #### Classes
-**3.3.1.** Deve ser descrito a abordagem de projeto utilizada.
+**3.3.1.** Deve ser descrito a abordagem de projeto utilizada, suas limitações, suposicoes de uso.
 
 ``` C++
-    // Exemplo bom
+    /* Exemplo bom
+    * Abordagem de projeto
+    * Limitações: "", ""
+    * Suposições de uso
+    */
+    class Game {
+
+    }
+
+
     // Exemplo ruim
+    class Game {
+
+    }
     
 ```
-**3.3.2.** Deve ser descrito as limitações, suposições de uso.
-
-``` C++
-    // Exemplo bom
-    // Exemplo ruim
-    
-```
 
 
-**3.3.3.** **Classes** Não documentar detalhes de implementação na interface.
+**3.3.2.** **Classes** Não documentar detalhes de implementação na interface.
 
 ``` C++
     // Exemplo bom
@@ -474,7 +463,7 @@
 **3.5.1.** **Variaveis** Caso uma linha seja extremamente complicada ou já ocorreu um erro posteriormente nela deve conter um comentário de uma linha explicando a mesma com um espaço do final do código.
 ```C++
     // Exemplo bom
-    int insert_pos = 0; // position to insert element in sorted part of array
+    int insert_pos = 0; // Position to insert element in sorted part of array.
 
     // Exemplo ruim
     int insert_pos = 0;
@@ -483,7 +472,7 @@
 **3.6.1.** **Paragrafos** Caso exita um grupo de linhas de código, documentar com uma ou duas linhas sobre a intenção do bloco.
 ```C++
     // Exemplo bom
-    // swap the roots
+    // Swap the roots
     oldRoot = root[0];
     root[0] = root[1];
     root[1] = oldRoot;
