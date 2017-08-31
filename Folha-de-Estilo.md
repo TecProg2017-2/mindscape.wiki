@@ -14,8 +14,6 @@
 * [3.7 Estrutura de Controle](#37-estrutura-de-controle)
 * [3.8 Rotinas](#38-rotinas)
 
-
-
 [4. Boas Práticas](#4-boas-práticas)
 
 [5. Assertivas](#5-assertivas)
