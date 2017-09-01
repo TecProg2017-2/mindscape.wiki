@@ -369,13 +369,13 @@
 
 ```
 
-**3.1.3.** Sempre deve ser usado `//` para comentários de uma linha e nunca  `/*` ... `*/`, alem disso os comentários **não podem terminar com (ponto final)** e devem **começar com letra maiúscula**.
+**3.1.3.** Sempre deve ser usado `//` para comentários de uma linha e nunca  `/*` ... `*/`, alem disso os comentários **devem terminar com (ponto final)** e devem **começar com letra maiúscula**.
 
 ``` C++
 
     // Exemplo bom
     // File: Game.cpp
-    // Purpose: Contains methods to game class' management
+    // Purpose: Contains methods to game class' management.
 
     // Exemplo ruim
     /**
