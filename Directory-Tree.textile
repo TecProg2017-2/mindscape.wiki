@@ -1,4 +1,4 @@
-Para a maior organização do grupo e com propositor de evitar conflitos, segue abaixo uma arvore dos arquivos do jogo onde cada integrante do grupo deve colocar seu nome na frente entre parenteses"()" para indicar que ira editar o arquivo de acordo com a folha de estilo.
+For a better group organization and with the intention of avoiding conflicts, a directory tree was created so that a member sinalizes what file it will be editing. It is done by writing its name between parenthesis on the right of the filename.
 Ex:  ├── animation.hpp (Victor)
 
 /**************************************************************************************************************/
