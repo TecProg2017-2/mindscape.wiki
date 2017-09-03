@@ -28,15 +28,15 @@ Select which branch will be selected to do the pull request:
 ![3](https://user-images.githubusercontent.com/18387694/29943484-0166411a-8e70-11e7-9549-ec2d76bdc6ca.png)
 
 ## Step 4
-* Make sure if the chosen branch files are **OK** and check if there are no conflicts. Now, click **Create Pull Request**:
+Make sure if the chosen branch files are **OK** and check if there are no conflicts. Now, click **Create Pull Request**:
 ![4](https://user-images.githubusercontent.com/18387694/29943481-0139f5b0-8e70-11e7-90cf-9e4b977feffe.png)
 
 ## Step 5 
 Following the given standard, put the name of the technique and its name separated by spaces and a dash in the middle:
 ```
-|---------------------------------|
+|-------------------------------------|
 | Name of the technique - Member Name |
-|---------------------------------|
+|-------------------------------------|
 
 Comment: GIF
 ```
