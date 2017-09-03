@@ -1,4 +1,4 @@
-## 0. Sumário
+## 0. Summary
 
 [1. Naming](#1-naming)
 
