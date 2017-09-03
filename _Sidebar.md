@@ -20,7 +20,7 @@
 * [5. Log]()
 
 ## Policies
-* [Branchs](https://github.com/TecProg2017-2/mindscape/wiki/Branches-Policy)
+* [Branches](https://github.com/TecProg2017-2/mindscape/wiki/Branches-Policy)
 * [Commits](https://github.com/TecProg2017-2/mindscape/wiki/Commits-Policy)
 * [Pull Requests](https://github.com/TecProg2017-2/mindscape/wiki/Pull-Requests-Policy)
 
