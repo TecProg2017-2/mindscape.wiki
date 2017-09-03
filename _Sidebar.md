@@ -1,4 +1,4 @@
-* [Folha de Estilo :notebook:](https://github.com/TecProg2017-2/mindscape/wiki/Style-Sheet)
+* [Style Sheet :notebook:](https://github.com/TecProg2017-2/mindscape/wiki/Style-Sheet)
 * [SDL Lazy Foo :video_game:](http://lazyfoo.net/tutorials/SDL/index.php)
 * [Directory Tree :evergreen_tree:](https://github.com/TecProg2017-2/mindscape/wiki/Directory-Tree)
 * [Defensive Programming :warning:](https://github.com/TecProg2017-2/mindscape/wiki/Defensive-Programming)
