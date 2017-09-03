@@ -18,7 +18,7 @@
 |        Vitor Falcão Costa        |     [vitorfhcosta@gmail.com]()    |             [@vitorfhc](https://github.com/vitorfhc)             |
 |      Romeu Carvalho Antunes      | [romeucarvalho2009@hotmail.com]() | [@RomeuCarvalhoAntunes](https://github.com/RomeuCarvalhoAntunes) |
 
-## Monitor
+## Peer Mentor
 
 |               Name               |               Email               |                              GitHub                              |
 |:--------------------------------:|:---------------------------------:|:----------------------------------------------------------------:|
