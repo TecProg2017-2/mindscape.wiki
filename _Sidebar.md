@@ -21,7 +21,7 @@
 
 ## Policies
 * [Branchs](https://github.com/TecProg2017-2/mindscape/wiki/Branches-Policy)
-* [Commits](https://github.com/TecProg2017-2/mindscape/wiki/Politica-de-Commits)
+* [Commits](https://github.com/TecProg2017-2/mindscape/wiki/Commits-Policy)
 * [Pull Requests](https://github.com/TecProg2017-2/mindscape/wiki/Politica-de-Pull-Requests)
 
 ## Sprints
