@@ -38,9 +38,8 @@
 **Responsible:** All members.
 
 ---
-[Folha de Estilo :notebook:](https://github.com/TecProg2017-2/mindscape/wiki/Folha-de-Estilo)
-
-[Politica de Commits, Branchs e Pull Requests](https://github.com/TecProg2017-2/mindscape/wiki/Politica-de-Commits-e-Branchs)
-
+[Branches Policy :notebook:](https://github.com/TecProg2017-2/mindscape/wiki/Branches-Policy)
+[Commits Policy :notebook:](https://github.com/TecProg2017-2/mindscape/wiki/Commits-Policy)
+[Pull Requests Policy :notebook:](https://github.com/TecProg2017-2/mindscape/wiki/Pull-Requests-Policy)
 -------
 
