@@ -29,7 +29,7 @@
 
 
 
-**Responsible:** Todos.
+**Responsible:** All members.
 
 -------
 
