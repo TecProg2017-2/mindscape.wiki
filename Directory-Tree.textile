@@ -1,4 +1,4 @@
-For a better group organization and with the intention of avoiding conflicts, a directory tree was created so that a member sinalizes what file it will be editing. It is done by writing its name between parenthesis on the right of the filename.
+For a better group organization and with the intention to avoid conflicts, a directory tree was created so that a member sinalizes what file it will be editing. It is done by writing its name between parenthesis on the right of the filename.
 Ex:  ├── animation.hpp (Victor)
 
 /**************************************************************************************************************/
