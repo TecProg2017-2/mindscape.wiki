@@ -9,7 +9,7 @@
 -------
 
 
-[1. Histórias da Sprint](#1-sprint-stories)
+[1. Sprint Stories](#1-sprint-stories)
 
 -------
 
