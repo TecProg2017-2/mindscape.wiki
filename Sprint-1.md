@@ -1,8 +1,8 @@
 **_Sprint_ Number**: 1
 
-**Start**: 21/08/2017
+**Start**: 08/21/2017
 
-**End**: 28/08/2017
+**End**: 08/28/2017
 
 **Duration**: A week
 
