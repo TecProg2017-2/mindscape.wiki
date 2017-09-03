@@ -4,7 +4,7 @@
 
 <p align="justify"> &emsp;&emsp; Wiki dedicated to documentation and programming techniques methods applied to the game MindScape.</p>
 
->Official <b>MindScape's</b> repository. Available in: <a href="https://github.com/mind-scape/mindscape" target="_blank">https://github.com/mind-scape/mindscape</a>. Accessed in: August 24 2017;
+>Official <b>MindScape's</b> repository. Available in: <a href="https://github.com/mind-scape/mindscape" target="_blank">https://github.com/mind-scape/mindscape</a>. Accessed on: August 24 2017;
 
 ## Team
 
