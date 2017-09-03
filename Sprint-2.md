@@ -1,41 +1,41 @@
-**Número da _Sprint_**: 2
+**Sprint Number**: 2
 
-**Data de Início**: 28/08/2017
+**Start**: 08/28/2017
 
-**Data de Término**: 11/09/2017
+**End**: 09/11/2017
 
-**Duração**: Duas semana
-
--------
-
-
-[1. Histórias da _Sprint_](#1-histórias-da-sprint)
+**Duration**: Two weeks
 
 -------
 
 
+[1. Histórias da Sprint](#1-sprint-stories)
 
-## 1. Histórias da _Sprint_
-
-**TS01** - Eu como desenvolvedor desejo refatorar o código para garantir uma melhor qualidade do código.
-
-#### _**Tasks**_
-
-- [ ] Aplicar Comentários em Métodos definidos na folha de estilo.
-
-- [ ] Comentar Arquivos.
-
-- [ ] Comentar Classes
-
-- [ ] Aplicar comentários MACRO em código caso necessário.
-
-- [ ] Aplicar boas práticas de programação.
-
-- [ ] Melhorar os indicares de qualidade do código.
+-------
 
 
 
-**Responsáveis:** Todos.
+## 1. Sprint Stories
+
+**TS01** - Me, as a developer, want to refactor the code in order to reach higher code quality.
+
+#### **Tasks**
+
+- [ ] Comment methods.
+
+- [ ] Comment files.
+
+- [ ] Comment classes.
+
+- [ ] Insert macro comments if necessary.
+
+- [ ] Apply Programming Best Practices.
+
+- [ ] Improve code quality indicators.
+
+
+
+**Responsible:** All members.
 
 ---
 [Folha de Estilo :notebook:](https://github.com/TecProg2017-2/mindscape/wiki/Folha-de-Estilo)
