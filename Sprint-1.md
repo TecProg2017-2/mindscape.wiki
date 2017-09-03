@@ -1,4 +1,4 @@
-**_Sprint_ Number**: 1
+**Sprint Number**: 1
 
 **Start**: 08/21/2017
 
@@ -9,17 +9,17 @@
 -------
 
 
-[1. _Sprint_ Stories](#1-sprint-stories)
+[1. Sprint Stories](#1-sprint-stories)
 
 -------
 
 
 
-## 1. _Sprint_ Stories
+## 1. Sprint Stories
 
 **TS01** - Me, as a developer, want to refactor the code in order to reach higher code quality.
 
-#### _**Tasks**_
+#### **Tasks**
 
 - [ ] Apply Style Sheet.
 
