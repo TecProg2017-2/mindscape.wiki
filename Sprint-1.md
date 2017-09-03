@@ -1,35 +1,35 @@
-**Número da _Sprint_**: 1
+**_Sprint_ Number**: 1
 
-**Data de Início**: 21/08/2017
+**Start**: 21/08/2017
 
-**Data de Término**: 28/08/2017
+**End**: 28/08/2017
 
-**Duração**: Uma semana
-
--------
-
-
-[1. Histórias da _Sprint_](#1-histórias-da-sprint)
+**Duration**: A week
 
 -------
 
 
+[1. _Sprint_ Stories](#1-sprint-stories)
 
-## 1. Histórias da _Sprint_
+-------
 
-**TS01** - Eu como desenvolvedor desejo refatorar o codigo para garantir uma melhor qualidade do código.
+
+
+## 1. _Sprint_ Stories
+
+**TS01** - Me, as a developer, want to refactor the code in order to reach higher code quality.
 
 #### _**Tasks**_
 
-- [ ] Aplicar a folha de estilo.
+- [ ] Apply Style Sheet.
 
-- [ ] Aplicar boas práticas de programação.
+- [ ] Apply Programming Best Practices.
 
-- [ ] Melhorar os indicares de qualidade do código.
+- [ ] Improve code quality indicators.
 
 
 
-**Responsáveis:** Todos.
+**Responsible:** Todos.
 
 -------
 
