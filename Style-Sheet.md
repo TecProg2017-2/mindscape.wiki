@@ -1,70 +1,70 @@
 ## 0. Sumário
 
-[1. Nomeação](#1-nomeação)
+[1. Naming](#1-naming)
 
-[2. Formatação](#2-formatação)
+[2. Formatting](#2-formatting)
 
-[3. Comentários](#3-comentários)
-* [3.1 Geral](#31-geral)
-* [3.2 Arquivos](#32-arquivos)
+[3. Commenting](#3-commenting)
+* [3.1 General](#31-general)
+* [3.2 Files](#32-Files)
 * [3.3 Classes](#33-classes)
-* [3.4 Programas](#34-programas)
-* [3.5 Variáveis](#35-variáveis)
-* [3.6 Parágrafos](#36-parágrafos)
-* [3.7 Estrutura de Controle](#37-estrutura-de-controle)
-* [3.8 Rotinas](#38-rotinas)
+* [3.4 Programs](#34-programs)
+* [3.5 Variables](#35-variables)
+* [3.6 Paragraphs](#36-paragraphs)
+* [3.7 Control Structures](#37-control-structures)
+* [3.8 Routines](#38-routines)
 
-[4. Boas Práticas](#4-boas-práticas)
+[4. Best Practices](#4-best-practices)
 
-[5. Assertivas](#5-assertivas)
+[5. Assertions](#5-assertions)
 
 [5. Log]()
 
 
 -----
 
-## 1. Nomeação
+## 1. Naming
 
-**1.1.** Usar snake_case para nomear atributos.
+**1.1.** Use snake_case to name attributes.
 
 ``` C++
 
-    // Exemplo bom
+    // Good example
     string student_name;
   
 
-    // Exemplo ruim
+    // Bad example
     string studentname;
 
 ```
 
-**1.2.** Usar snake_case para nomear métodos e parâmetros.
+**1.2.** Use snake_case to name methods and parameters.
 
 ``` C++
 
-    // Exemplo bom
+    // Good example
     void set_student_name(int student_name) {
         this.student_name = student_name;
     }
 
-    // Exemplo ruim
+    // Bad example
     void setstudentname(int studentname) {
         this.studentName = studentname;
     }
 ```
 
-**1.3.** Todo nome de método deve expressar verbalmente o que ele faz.
+**1.3.** Every method name must express verbally what it does.
 
 ``` C++
 
-    // Exemplo bom
+    // Good example
     void register_user(User user) {
         UserDAO user_DAO = new UserDAO();
 
         user_DAO.save_user(user);
     }
 
-    // Exemplo ruim
+    // Bad example
     void user_registration(User user) {
         UserDAO user_DAO = new UserDAO();
 
@@ -73,96 +73,96 @@
 
 ```
 
-**1.4.** Usar PascalCase para nomear classes e interfaces.
+**1.4.** Use PascalCase to name classes and interfaces.
 
 ``` Java
 
-    // Exemplo bom
+    // Good example
     class EventException : public Exception {
         ...
 
     }
 
-    // Exemplo ruim
+    // Bad example
     class eventexception : public Exception {
         ...
 
     }
 ```
 
-**1.5.** Usar nomes significativos para nomear atributos. Abreviações não devem ser usadas.
+**1.5.** Use significative names on attributes. Abbreviations must not be used.
 
 ``` C++
 
-    // Exemplo bom
+    // Good example
     string play_button_text;
 
-    // Exemplo ruim
+    // Bad example
     Button pbt;
 
 ```
 
-**1.6.**  Não devem haver nomes de atributos com apenas um caractere, como `a`, `b`, `c`. Exceto para o caractere `i` em loops. 
+**1.6.**  There must not be attributes named with a single character, like `a`, `b`, `c`. The only exception is `i` on loops.
 
 ``` C++
 
-    // Exemplo bom
+    // Good example
     Button play_button;
 
-    // Exemplo ruim
+    // Bad example
     Button b;
 
 ```
 
-**1.7.** Constantes devem ser escritas SCREAMING_SNAKE_CASE.
+**1.7.** Constants must be written on SCREAMING_SNAKE_CASE.
 
 ``` C++
 
-    // Exemplo bom
+    // Good example
     const int MINIMUM_PASSWORD_HEIGHT = 6;
 
-    // Exemplo ruim
+    // Bad example
     const int MINIMUMPASSWORDHEIGHT = 6;
 
 ```
 
-**1.8.** Tratar acrônimos como palavras.
+**1.8.** Treat acronyms as words.
 
 ``` C++
 
-    // Exemplo bom
+    // Good example
     string url_post = https://google/api/save;
 
-    // Exemplo ruim
+    // Bad example
     string URL_post = https://google/api/save;
 
 ```
 
-**[[Voltar ao topo|Folha-de-Estilo]]**
+**[[Back to top|Style-Sheet]]**
 
 -----
-## 2. Formatação 
+## 2. Formatting 
 
-**2.1.** Usar TAB para indentar, com tamanho 4.
+**2.1.** Use size 4 TAB to indent.
 
 ``` C++
     
-    // Exemplo bom
+    // Good example
     string get_student_name() {
         return student_name;
     }
 
-    // Exemplo ruim
+    // Bad example
     string get_student_name() {
     return student_name;
     }
 ```
 
-**2.2.** Usar uma linha em branco para separar grupos lógicos.
+**2.2.** Skip a line to separate logical groups.
 
 ``` C++
 
-    // Exemplo bom
+    // Good example
     int img_flags = IMG_INIT_PNG;
 
     if (SDL_Init(SDL_INIT_VIDEO|SDL_INIT_AUDIO) < 0) {
@@ -173,7 +173,7 @@
         throw_error("IMG_Init");
     }
 
-    // Exemplo ruim
+    // Bad example
     int img_flags = IMG_INIT_PNG;
     if (SDL_Init(SDL_INIT_VIDEO|SDL_INIT_AUDIO) < 0) {
         throw_error("SDL_Init");
@@ -184,11 +184,11 @@
 
 ```
 
-**2.3.** Linhas devem possuir no máximo 80 caracteres.
+**2.3.** Single line expressions must not have more than 80 characters.
 
 ``` C++
 
-    // Exemplo bom
+    // Good example
     string convertStudentToJson(Student studentToSave) {
         JSONStringer studentJson = new JSONStringer();
         try {
@@ -207,7 +207,7 @@
         return studentJson.toString();
     }
 
-    // Exemplo ruim
+    // Bad example
     string convertStudentToJson(Student studentToSave) {
         JSONStringer studentJson = new JSONStringer();
         try {
@@ -220,16 +220,16 @@
 
 ```
 
-**2.4.** A chave de abertura de um método, loop ou estrutura condicional, deve estar na mesma linha com um espaço da função, e a chave de fechamento deve estar um nível atrás do código.
+**2.4.** Do not skip a line to open a bracket that belongs to a method, loop or conditional structure. Instead, give it a single space. The closing bracket must have the same indentation level as its own structure.
 
 ``` C++
 
-    // Exemplo bom
+    // Good example
     std::list<Group> get_class_groups() {
         return groups;
     }
 
-    // Exemplo ruim
+    // Bad example
     std::list<Group> get_class_groups()
     {
         return groups;
@@ -237,43 +237,43 @@
 
 ```
 
-**2.5.** Deve haver espaços entre operadores, comparadores, `=`, `:` e `?`.
+**2.5.** There must be a space between operators.
 
 ``` C++
     
-    // Exemplo bom
+    // Good example
     void set_class_id_owner(int id_owner) {
         this.id_owner = id_owner;
     }
 
-    // Exemplo ruim
+    // Bad example
     void set_class_id_owner(int id_owner) {
         this.id_owner=id_owner;
     }
 
 ```
 
-**2.6.** Não deve haver espaços depois de `(`, `[` e antes de `)`, `]`.
+**2.6.** There must not be any space after `(`, `[` and before `)`, `]`.
 
 ``` C++
 
-    // Exemplo bom
+    // Good example
     void set_rate(int rate) {
         this.rate = rate;
     }
 
-    // Exemplo ruim
+    // Bad example
     void set_rate  ( int rate ) {
         this.rate = rate;
     }
 
 ``` 
 
-**2.7.** Em loops, deve haver espaço depois do ponto e vírgula.
+**2.7.** In loops. there must be a space after `;`.
 
 ``` C++
 
-    // Exemplo bom
+    // Good example
     for (i = 0; i < players.size(); i++) {
         for (int j = 0; j < players.size() - 1; j++) {
             if (player.get(j) > player.get(j + 1)) {
@@ -284,7 +284,7 @@
 	}
     }
 
-    // Exemplo ruim
+    // Bad example
     for (i = 0;i < players.size();i++) {
         for (int j = 0; j < players.size() - 1; j++) {
             if (player.get(j) > player.get(j + 1)) {
@@ -295,11 +295,11 @@
 	}
     }
 ```
-**2.8.** Deve haver espaços depois do nome do método e depois de `for`, `if`, `else if` e `switch`.
+**2.8.** There must be a space after a method name, `for`, `if`, `else if` and `switch`.
 
 ``` C++
 
-    // Exemplo bom
+    // Good example
     bool getUserLoginStatus() {
        bool isUserLoggedIn = false;
        LoginUtility loginUtility.getIntance();
@@ -314,7 +314,7 @@
        return isUserLoggedIn;
     }
 
-    // Exemplo ruim
+    // Bad example
     bool getUserLoginStatus(){
        bool isUserLoggedIn = false;
        LoginUtility loginUtility.getInstance();
@@ -332,52 +332,52 @@
 ```
 
 
-**[[Voltar ao topo|Folha-de-Estilo]]**
+**[[Back to top|Style-Sheet]]**
 
 -----
-## 3. Comentários
+## 3. Commenting
 
 
-### 3.1 Geral
+### 3.1 General
 
-**3.1.1.** Os comentários devem ter a mesma indentação do código.
+**3.1.1.** Comments must have the same indentation as the code.
 
 ``` C++
     
-    // Exemplo bom
+    // Good example
     // Set the required name for class Game, replacing the default name.
     Game game = new Game("Mind Scape");
 
-    // Exemplo ruim
+    // Bad example
     // Set the required name for class Game, replacing the default name.
         Game game = new Game("Mind Scape");
 
 ```
 
-**3.1.2.** Os comentários devem ser escritos em ingles.
+**3.1.2.** Comments must be written in English.
 
 ``` C++
     
-    // Exemplo bom
+    // Good example
     // Create an component and add it to game class.
     game.add_component(Component one);
 
 
-    // Exemplo ruim
+    // Bad example
     // Cria um componente e adiciona a classe jogo.
     game.add_component(Component one);
 
 ```
 
-**3.1.3.** Sempre deve ser usado `//` para comentários de uma linha e nunca  `/*` ... `*/`, alem disso os comentários **devem terminar com (ponto final)** e devem **começar com letra maiúscula**.
+**3.1.3.** Use `//` for single line comments and `/*` ... `*/` for multi-line comments. Besides that, comments **must end with a period** and **must always start with a capital letter**.
 
 ``` C++
 
-    // Exemplo bom
+    // Good example
     // File: Game.cpp
     // Purpose: Contains methods to game class' management.
 
-    // Exemplo ruim
+    // Bad example
     /**
     *  File: Game.cpp
     *  Purpose: Contains methods to game class' management
@@ -385,12 +385,12 @@
 ```
 
 
-### 3.2 Arquivos
-**3.2.1.** Descrever no inicio o nome do arquivo, a licença, proposito e conteúdo do arquivo .
+### 3.2 Files
+**3.2.1.** Describe, in the beginning of a file, the license, purpose and the content of the file.
 
 ``` C++
 
-    // Exemplo bom
+    // Good example
 
     /** 
      * @file Game.cpp
@@ -402,7 +402,7 @@
      * https://github.com/TecProg2017-2/mindscape/blob/master/LICENSE.md
      */
 
-    // Exemplo ruim
+    // Bad example
     // VOID
 
     
@@ -411,21 +411,21 @@
 
 
 ### 3.3 Classes
-**3.3.1.** Deve ser descrito a abordagem de projeto utilizada, suas limitações, suposicoes de uso.
+**3.3.1.** There must be described the used approach, its limitations and application examples.
 
 ``` C++
-    // Exemplo bom
+    // Good example
     /** 
-     * Abordagem de projeto.
-     * Limitações: "", "".
-     * Suposições de uso.
+     * Used approach.
+     * Limitations: "", "".
+     * Application examples.
      */
     class Game {
 
     }
 
 
-    // Exemplo ruim
+    // Bad example
     class Game {
 
     }
@@ -433,19 +433,19 @@
 ```
 
 
-**3.3.2.** Não documentar detalhes de implementação na interface.
+**3.3.2.** Do not document implementation details on interface.
 
 ``` C++
     // TODO
     
 ```
 
-### 3.8 Rotinas
-**3.8.1.** Devem estar acima do método e perto do mesmo. Na primeira linha deve conter um resumo do código explicando oque esse método faz no contexto do jogo e na segunda linha explicando o porque do trecho de código.
+### 3.8 Routines
+**3.8.1.** Must be above the method and close to it. In the first line, there must be a brief of the code explaining what the method does and, in the line below, why it is there.
 
 ``` C++
 
-    // Exemplo bom
+    // Good example
     /**
      *  @fn int move_x(Player player, x)
      *  @brief Resumo do código(oque esse método faz no contexto do jogo. Porque.
@@ -457,62 +457,62 @@
     int move_x(Player player, x); 
 
 
-    // Exemplo ruim
+    // Bad example
     codigo
 
 ```
 
-### 3.4 Programas
+### 3.4 Programs
 **3.4.1.** 
 ```C++
 //TODO
 ```
 
-### 3.5 Variáveis
-**3.5.1.** Caso uma linha seja extremamente complicada ou já ocorreu um erro posteriormente nela deve conter um comentário de uma linha explicando a mesma com um espaço do final do código.
+### 3.5 Variables
+**3.5.1.** If a piece of the code is extremely complicated or there has been an error before, there must be a single-line comment, preceded by a space, clarifying the situation.
 ```C++
-    // Exemplo bom
+    // Good example
     int insert_pos = 0; /**< Position to insert element in sorted part of array */
 
-    // Exemplo ruim
+    // Bad example
     int insert_pos = 0; 
 ````
 
-### 3.6 Parágrafos
-**3.6.1.** Caso exita um grupo de linhas de código, documentar com uma ou duas linhas sobre a intenção do bloco.
+### 3.6 Pargraphs
+**3.6.1.** In case of a block of code, document, with single or double lined comment, its intention.
 ```C++
-    // Exemplo bom
-    /**< Swap the roots */
+    // Good example
+    // Swap the roots
     oldRoot = root[0];
     root[0] = root[1];
     root[1] = oldRoot;
 
-    // Exemplo ruim
+    // Bad example
     oldRoot = root[0];
     root[0] = root[1];
     root[1] = oldRoot;
 ```
 
-### 3.7 Estrutura de Controle
-**3.7.1.** Estruturas de decisão como **if** e **case**, pode-se comentar o motivo da decisão e um resumo do resultado obtido.
+### 3.7 Control Structures
+**3.7.1.** There can be comments that clarify the decision condition and a brief of its results.
 ```C++
-    // Exemplo bom
+    // Good example
     if (*inputString != END_OF_STRING) {
     // read past comma and subsequent blanks to get to the next input field
         inputString++;
     }
    
 
-    // Exemplo ruim
+    // Bad example
     if (*inputString != END_OF_STRING) {
         inputString++;
     }
     
 ```
 
-**3.7.2.** Comentar final das estruturas de controle, principalmente quando são loops muito longos.
+**3.7.2.** Comment the end of control structures, specially when there are long blocks.
 ```C++
-    // Exemplo bom
+    // Good example
     if (*inputString != END_OF_STRING) {
     // read past comma and subsequent blanks to get to the next input field
         inputString++;
@@ -524,7 +524,7 @@
 
    
 
-    // Exemplo ruim
+    // Bad example
     if (*inputString != END_OF_STRING) {
     // read past comma and subsequent blanks to get to the next input field
         inputString++;
@@ -538,28 +538,28 @@
 
 
 
-**[[Voltar ao topo|Folha-de-Estilo]]**
+**[[Back to top|Style-Sheet]]**
 
 -----
-## 4. Boas Práticas
+## 4. Best Practices
 
-**4.1.** Use constantes ao invés de números e strings mágicas.
+**4.1.** Use const instead of magical numbers or strings.
 
 ``` C++
     
-    // Exemplo bom
+    // Good example
     const double INVALID_LATITUDE = 91.0000;
     double latitude = INVALID_LATITUDE;
 
-    // Exemplo ruim
+    // Bad example
     double latitude = 91.0000;
 ```
 
-**4.2.** Um método deve realizar apenas uma tarefa.
+**4.2.** A method must do only one task.
 
 ``` C++
     
-    // Exemplo bom
+    // Good example
     string convertStudentToJson(Student student_to_save) {
         JSONStringer student_json = new JSONStringer();
         try {
@@ -579,15 +579,15 @@
     }
 ```
 
-**[[Voltar ao topo|Folha-de-Estilo]]**
+**[[Back to top|Style-Sheet]]**
 
 -----
-## 5. Assertivas
+## 5. Assertions
 
-**5.1.** Use assertivas para documentar e verificar  precondições  e pós-condições.
+**5.1.** Use assertions to document and verify pre and post conditions.
 ```C++
 
-// Exemplo bom
+// Good example
 void copy_string_to_object(object* object, char* string) {
     assert(object != NULL);
     assert(object->my_string != NULL);
@@ -597,7 +597,7 @@ void copy_string_to_object(object* object, char* string) {
 
 }
 
-// Exemplo ruim
+// Bad example
 void copy_string_to_object(object* object, char* string) {
     strcpy(object->my_string, string);
 
@@ -605,19 +605,19 @@ void copy_string_to_object(object* object, char* string) {
 ```
 
 
-**5.2.** Evitar incluir código executável em assertivas.
+**5.2.** Avoid including executable code in assertions.
 ```C++
 
-// Exemplo bom
+// Good example
 Player* spider
 assert(spider != NULL);
 
 
-// Exemplo ruim
+// Bad example
 assert(spider->jump() != NULL);
 ```
 
-**[[Voltar ao topo|Folha-de-Estilo]]**
+**[[Back to top|Style-Sheet]]**
 
 
 
