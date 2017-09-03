@@ -19,7 +19,7 @@
 * [5. Assertivas](https://github.com/TecProg2017-2/mindscape/wiki/Folha-de-Estilo#5-assertivas)
 * [5. Log]()
 
-## Policy
+## Policies
 * [Branchs](https://github.com/TecProg2017-2/mindscape/wiki/Politica-de-Branchs)
 * [Commits](https://github.com/TecProg2017-2/mindscape/wiki/Politica-de-Commits)
 * [Pull Requests](https://github.com/TecProg2017-2/mindscape/wiki/Politica-de-Pull-Requests)
