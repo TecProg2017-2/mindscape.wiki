@@ -1,5 +1,3 @@
-![](http://www.stack.nl/~dimitri/doxygen/images/doxygen.png)
-
 # Installation
 
 ### Doxygen
