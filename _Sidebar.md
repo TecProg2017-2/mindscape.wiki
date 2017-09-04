@@ -3,6 +3,10 @@
 * [Directory Tree :evergreen_tree:](https://github.com/TecProg2017-2/mindscape/wiki/Directory-Tree)
 * [Defensive Programming :warning:](https://github.com/TecProg2017-2/mindscape/wiki/Defensive-Programming)
 
+## ![](http://www.stack.nl/~dimitri/doxygen/images/doxygen.png)
+* [Installation and Running](https://github.com/TecProg2017-2/mindscape/wiki/Doxygen)
+* [Documentation and Examples](https://github.com/TecProg2017-2/mindscape/wiki/Doxygen-Example)
+
 ## Style Sheet
 * [1. Naming](https://github.com/TecProg2017-2/mindscape/wiki/Style-Sheet#1-naming)
 * [2. Formatting](https://github.com/TecProg2017-2/mindscape/wiki/Style-Sheet#2-formatting)
