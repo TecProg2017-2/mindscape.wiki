@@ -11,7 +11,7 @@ StyleSheet-GuilhermeLacerda
 ```
 
 ## Second Task
-* Practical Example 2 :
+* Practical Example:
 ```
 Comment-GuilhermeLacerda
 ```
