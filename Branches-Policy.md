@@ -1,16 +1,16 @@
-## Branches creation
+# Branches creation
 
 * To create a branch, the following model must be applied:
 ```
 TechniqueName-FullName
 ```
-### First Task
+## First Task
 * Practical Example:
 ```
 StyleSheet-GuilhermeLacerda
 ```
 
-### Second Task
+## Second Task
 * Practical Example 2 :
 ```
 Comment-GuilhermeLacerda
