@@ -46,32 +46,32 @@ mindscape
     ├── engine
     │   ├── CMakeLists.txt
     │   ├── include
-    │   │   ├── animation.hpp (Arthur Diniz)
-    │   │   ├── audio.hpp (Arthur Diniz)
-    │   │   ├── CMakeLists.txt (Arthur Diniz)
-    │   │   ├── color.hpp (Arthur Diniz)
-    │   │   ├── component.hpp (Arthur Diniz)
-    │   │   ├── event_handler.hpp (Arthur Diniz)
-    │   │   ├── event.hpp (Arthur Diniz)
-    │   │   ├── game.hpp (Bruna Pinos)
-    │   │   ├── game_object.hpp (Bruna Pinos)
-    │   │   ├── hitbox.hpp (Bruna Pinos)
-    │   │   ├── image.hpp (Bruna Pinos)
-    │   │   ├── keyboard_event.hpp (Bruna Pinos)
-    │   │   ├── level.hpp (Bruna Pinos)
-    │   │   ├── observable.hpp (Guilherme Lacerda)
-    │   │   ├── observer.hpp (Guilherme Lacerda)
-    │   │   ├── persistence_dat.hpp (Guilherme Lacerda)
-    │   │   ├── persistence.hpp (Guilherme Lacerda)
-    │   │   ├── persistence_map.hpp (Guilherme Lacerda)
-    │   │   ├── physics.hpp (Guilherme Lacerda)
-    │   │   ├── scene.hpp (Vitor Falcão)
-    │   │   ├── SDL2basics.hpp (Vitor Falcão)
-    │   │   ├── state_map.hpp (Vitor Falcão)
-    │   │   ├── text.hpp (Vitor Falcão)
-    │   │   ├── time.hpp (Vitor Falcão)
-    │   │   ├── timer.hpp (Vitor Falcão)
-    │   │   └── translator.hpp (Victor Moura)
+    │   │   ├── animation.hpp 
+    │   │   ├── audio.hpp 
+    │   │   ├── CMakeLists.txt 
+    │   │   ├── color.hpp 
+    │   │   ├── component.hpp 
+    │   │   ├── event_handler.hpp 
+    │   │   ├── event.hpp 
+    │   │   ├── game.hpp 
+    │   │   ├── game_object.hpp 
+    │   │   ├── hitbox.hpp 
+    │   │   ├── image.hpp 
+    │   │   ├── keyboard_event.hpp 
+    │   │   ├── level.hpp 
+    │   │   ├── observable.hpp
+    │   │   ├── observer.hpp 
+    │   │   ├── persistence_dat.hpp 
+    │   │   ├── persistence.hpp 
+    │   │   ├── persistence_map.hpp 
+    │   │   ├── physics.hpp 
+    │   │   ├── scene.hpp 
+    │   │   ├── SDL2basics.hpp 
+    │   │   ├── state_map.hpp 
+    │   │   ├── text.hpp 
+    │   │   ├── time.hpp 
+    │   │   ├── timer.hpp 
+    │   │   └── translator.hpp 
     │   └── src (153 métodos)
     │       ├── animation.cpp (5 métodos) (Guilherme Lacerda)
     │       ├── audio.cpp (11 métodos) (Guilherme Lacerda)
@@ -93,32 +93,32 @@ mindscape
     │       ├── timer.cpp (5 métodos) (Guilherme Augusto)
     │       └── translator.cpp (1 método) (Guilherme Augusto)
     ├── include
-    │   ├── action.hpp (Victor Moura)
-    │   ├── arm.hpp (Victor Moura)
-    │   ├── background.hpp (Victor Moura)
-    │   ├── boss.hpp (Victor Moura)
-    │   ├── button.hpp (Victor Moura)
-    │   ├── clown.hpp (Guilherme Augusto)
-    │   ├── dark_girl.hpp (Guilherme Augusto) 
-    │   ├── enemy.hpp (Guilherme Augusto)
-    │   ├── fighter.hpp (Guilherme Augusto)
-    │   ├── fox.hpp (Guilherme Augusto)
-    │   ├── game_event.hpp (Guilherme Augusto)
-    │   ├── game.hpp (Romeu)
-    │   ├── game_object_factory.hpp (Romeu)
-    │   ├── globals.hpp (Romeu)
-    │   ├── goop.hpp (Romeu)
-    │   ├── hud_fox.hpp (Romeu)
-    │   ├── hud_girl.hpp (Romeu)
-    │   ├── level_factory.hpp (Romeu)
-    │   ├── little_girl.hpp (Arthur Diniz)
-    │   ├── music_player.hpp (Bruna Pinos)
-    │   ├── platform.hpp (Guilherme Lacerda)
-    │   ├── scorpion.hpp (Guilherme Augusto)
-    │   ├── select_arrow.hpp (Vitor Falcão)
-    │   ├── spider.hpp (Victor Moura)
-    │   ├── star.hpp (Guilherme Augusto)
-    │   └── uncle.hpp (Bruna Pinos)
+    │   ├── action.hpp
+    │   ├── arm.hpp 
+    │   ├── background.hpp 
+    │   ├── boss.hpp 
+    │   ├── button.hpp 
+    │   ├── clown.hpp 
+    │   ├── dark_girl.hpp
+    │   ├── enemy.hpp
+    │   ├── fighter.hpp 
+    │   ├── fox.hpp 
+    │   ├── game_event.hpp
+    │   ├── game.hpp 
+    │   ├── game_object_factory.hpp 
+    │   ├── globals.hpp
+    │   ├── goop.hpp
+    │   ├── hud_fox.hpp 
+    │   ├── hud_girl.hpp 
+    │   ├── level_factory.hpp 
+    │   ├── little_girl.hpp 
+    │   ├── music_player.hpp 
+    │   ├── platform.hpp 
+    │   ├── scorpion.hpp 
+    │   ├── select_arrow.hpp
+    │   ├── spider.hpp 
+    │   ├── star.hpp 
+    │   └── uncle.hpp 
     ├── LICENSE.md
     ├── README.md
     ├── rpm
