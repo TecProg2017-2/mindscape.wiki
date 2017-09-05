@@ -393,6 +393,7 @@
     // Good example
 
     /* 
+     * Game.hpp
      * Purpose: Contains methods to game class' management.
      * 
      * MIT License
@@ -411,8 +412,10 @@
 ``` C++
     // Good example
     /** 
-     * A test class. A more elaborate class description.
-     * Limitations: "", "".
+     * @brief A Hitbox class.
+     * 
+     * A more elaborate class description.
+     * @warning Limitations: "", "".
      */
     class Game {
 
