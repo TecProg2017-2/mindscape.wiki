@@ -392,9 +392,8 @@
 
     // Good example
 
-    /** 
-     * @file Game.cpp
-     * @brief Purpose: Contains methods to game class' management.
+    /* 
+     * Purpose: Contains methods to game class' management.
      * 
      * MIT License
      * Copyright (c) 2017 MindScape
@@ -404,27 +403,21 @@
 
     // Bad example
     // VOID
-
     
 ```
-
-
-
 ### 3.3 Classes
 **3.3.1.** There must be described the used approach, its limitations and application examples.
 
 ``` C++
     // Good example
     /** 
-     * Used approach.
+     * A test class. A more elaborate class description.
      * Limitations: "", "".
-     * Application examples.
      */
     class Game {
 
     }
-
-
+  
     // Bad example
     class Game {
 
@@ -447,18 +440,17 @@
 
     // Good example
     /**
-     *  @fn int move_x(Player player, x)
-     *  @brief Resumo do código(oque esse método faz no contexto do jogo. Porque.
+     * Resumo do código(oque esse método faz no contexto do jogo. 
+     * Porque.
      *  
-     *  @param player ahgsdjahsd.
-     *  @param x ahsgdkasjd.
-     *  @return descrever o retorno ( se a função for void descreva como "void") .
+     * @param player ahgsdjahsd.
+     * @param x ahsgdkasjd.
+     * @return descrever o retorno ( se a função for void descreva como "void") .
      */ 
-    int move_x(Player player, x); 
-
+    int move_x(Player player, int x); 
 
     // Bad example
-    codigo
+    int move_x(Player player, int x); 
 
 ```
 
