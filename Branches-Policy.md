@@ -10,4 +10,9 @@ TechniqueName-FullName
 StyleSheet-GuilhermeLacerda
 ```
 
+* Practical Example 2 :
+```
+Comment-GuilhermeLacerda
+```
+
 
