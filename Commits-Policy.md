@@ -14,7 +14,7 @@
 ```
 [STYLE SHEET] Apply technique 1 and 2
 ```
-## First Task
+## Second Task
 In this second task the commits will be done by classes, that includes **.cpp** and **.hpp** files for **each** commit.
 
 * Practical Example:
