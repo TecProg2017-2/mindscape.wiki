@@ -46,109 +46,109 @@ mindscape
     ├── engine
     │   ├── CMakeLists.txt
     │   ├── include
-    │   │   ├── animation.hpp 
-    │   │   ├── audio.hpp 
-    │   │   ├── CMakeLists.txt
-    │   │   ├── color.hpp
-    │   │   ├── component.hpp 
-    │   │   ├── event_handler.hpp 
-    │   │   ├── event.hpp
-    │   │   ├── game.hpp 
-    │   │   ├── game_object.hpp 
-    │   │   ├── hitbox.hpp 
-    │   │   ├── image.hpp
-    │   │   ├── keyboard_event.hpp 
-    │   │   ├── level.hpp
-    │   │   ├── observable.hpp
-    │   │   ├── observer.hpp
-    │   │   ├── persistence_dat.hpp
-    │   │   ├── persistence.hpp
-    │   │   ├── persistence_map.hpp
-    │   │   ├── physics.hpp
-    │   │   ├── scene.hpp
-    │   │   ├── SDL2basics.hpp
-    │   │   ├── state_map.hpp
-    │   │   ├── text.hpp 
-    │   │   ├── time.hpp
-    │   │   ├── timer.hpp
-    │   │   └── translator.hpp
+    │   │   ├── animation.hpp (Arthur Diniz)
+    │   │   ├── audio.hpp (Arthur Diniz)
+    │   │   ├── CMakeLists.txt (Arthur Diniz)
+    │   │   ├── color.hpp (Arthur Diniz)
+    │   │   ├── component.hpp (Arthur Diniz)
+    │   │   ├── event_handler.hpp (Arthur Diniz)
+    │   │   ├── event.hpp (Arthur Diniz)
+    │   │   ├── game.hpp (Bruna Pinos)
+    │   │   ├── game_object.hpp (Bruna Pinos)
+    │   │   ├── hitbox.hpp (Bruna Pinos)
+    │   │   ├── image.hpp (Bruna Pinos)
+    │   │   ├── keyboard_event.hpp (Bruna Pinos)
+    │   │   ├── level.hpp (Bruna Pinos)
+    │   │   ├── observable.hpp (Guilherme Lacerda)
+    │   │   ├── observer.hpp (Guilherme Lacerda)
+    │   │   ├── persistence_dat.hpp (Guilherme Lacerda)
+    │   │   ├── persistence.hpp (Guilherme Lacerda)
+    │   │   ├── persistence_map.hpp (Guilherme Lacerda)
+    │   │   ├── physics.hpp (Guilherme Lacerda)
+    │   │   ├── scene.hpp (Vitor Falcão)
+    │   │   ├── SDL2basics.hpp (Vitor Falcão)
+    │   │   ├── state_map.hpp (Vitor Falcão)
+    │   │   ├── text.hpp (Vitor Falcão)
+    │   │   ├── time.hpp (Vitor Falcão)
+    │   │   ├── timer.hpp (Vitor Falcão)
+    │   │   └── translator.hpp (Victor Moura)
     │   └── src (153 métodos)
-    │       ├── animation.cpp (5 métodos)
-    │       ├── audio.cpp (11 métodos)
-    │       ├── component.cpp (9 métodos)
-    │       ├── event_handler.cpp (6 métodos)
-    │       ├── game.cpp (41 métodos)
-    │       ├── game_object.cpp (19 métodos)
-    │       ├── hitbox.cpp (9métodos)
-    │       ├── image.cpp (6 métodos)
-    │       ├── keyboard_event.cpp (1 método)
-    │       ├── level.cpp (3 métodos)
-    │       ├── persistence_dat.cpp (3 métodos)
-    │       ├── persistence_map.cpp (4 métodos)
-    │       ├── physics.cpp (9 métodos)
-    │       ├── scene.cpp (10 métodos)
-    │       ├── state_map.cpp (2 métodos)
-    │       ├── text.cpp (3 métodos)
-    │       ├── time.cpp (6 métodos)
-    │       ├── timer.cpp (5 métodos)
-    │       └── translator.cpp (1 método)
+    │       ├── animation.cpp (5 métodos) (Guilherme Lacerda)
+    │       ├── audio.cpp (11 métodos) (Guilherme Lacerda)
+    │       ├── component.cpp (9 métodos) (Arthur Diniz)
+    │       ├── event_handler.cpp (6 métodos) (Guilherme Lacerda)
+    │       ├── game_object.cpp (41 métodos) (Arthur Diniz)
+    │       ├── game.cpp (19 métodos) (Guilherme Lacerda)
+    │       ├── hitbox.cpp (9 métodos) (Guilherme Lacerda)
+    │       ├── image.cpp (6 métodos) (Romeu)
+    │       ├── keyboard_event.cpp (1 método) (Vitor Falcão)
+    │       ├── level.cpp (3 métodos) (Romeu)
+    │       ├── persistence_dat.cpp (3 métodos) (Romeu)
+    │       ├── persistence_map.cpp (4 métodos) (Romeu)
+    │       ├── physics.cpp (9 métodos) (Victor Moura)
+    │       ├── scene.cpp (10 métodos) (Victor Moura)
+    │       ├── state_map.cpp (2 métodos) (Guilherme Augusto)
+    │       ├── text.cpp (3 métodos) (Vitor Falcão)
+    │       ├── time.cpp (6 métodos) (Vitor Falcão)
+    │       ├── timer.cpp (5 métodos) (Guilherme Augusto)
+    │       └── translator.cpp (1 método) (Guilherme Augusto)
     ├── include
-    │   ├── action.hpp
-    │   ├── arm.hpp 
-    │   ├── background.hpp 
-    │   ├── boss.hpp 
-    │   ├── button.hpp 
-    │   ├── clown.hpp
-    │   ├── dark_girl.hpp 
-    │   ├── enemy.hpp
-    │   ├── fighter.hpp
-    │   ├── fox.hpp 
-    │   ├── game_event.hpp
-    │   ├── game.hpp 
-    │   ├── game_object_factory.hpp
-    │   ├── globals.hpp
-    │   ├── goop.hpp
-    │   ├── hud_fox.hpp
-    │   ├── hud_girl.hpp
-    │   ├── level_factory.hpp
-    │   ├── little_girl.hpp 
-    │   ├── music_player.hpp 
-    │   ├── platform.hpp 
-    │   ├── scorpion.hpp
-    │   ├── select_arrow.hpp 
-    │   ├── spider.hpp
-    │   ├── star.hpp 
-    │   └── uncle.hpp 
+    │   ├── action.hpp (Victor Moura)
+    │   ├── arm.hpp (Victor Moura)
+    │   ├── background.hpp (Victor Moura)
+    │   ├── boss.hpp (Victor Moura)
+    │   ├── button.hpp (Victor Moura)
+    │   ├── clown.hpp (Guilherme Augusto)
+    │   ├── dark_girl.hpp (Guilherme Augusto) 
+    │   ├── enemy.hpp (Guilherme Augusto)
+    │   ├── fighter.hpp (Guilherme Augusto)
+    │   ├── fox.hpp (Guilherme Augusto)
+    │   ├── game_event.hpp (Guilherme Augusto)
+    │   ├── game.hpp (Romeu)
+    │   ├── game_object_factory.hpp (Romeu)
+    │   ├── globals.hpp (Romeu)
+    │   ├── goop.hpp (Romeu)
+    │   ├── hud_fox.hpp (Romeu)
+    │   ├── hud_girl.hpp (Romeu)
+    │   ├── level_factory.hpp (Romeu)
+    │   ├── little_girl.hpp (Arthur Diniz)
+    │   ├── music_player.hpp (Bruna Pinos)
+    │   ├── platform.hpp (Guilherme Lacerda)
+    │   ├── scorpion.hpp (Guilherme Augusto)
+    │   ├── select_arrow.hpp (Vitor Falcão)
+    │   ├── spider.hpp (Victor Moura)
+    │   ├── star.hpp (Guilherme Augusto)
+    │   └── uncle.hpp (Bruna Pinos)
     ├── LICENSE.md
     ├── README.md
     ├── rpm
     │   ├── mindscape.spec
     │   └── packager.sh
     ├── src (195 métodos)
-    │   ├── action.cpp (1 método)
-    │   ├── arm.cpp (8 métodos)
-    │   ├── background.cpp (3 métodos)
-    │   ├── boss.cpp (2 métodos)
-    │   ├── button.cpp (2 métodos)
-    │   ├── clown.cpp (17 métodos)
-    │   ├── dark_girl.cpp (16 métodos)
+    │   ├── action.cpp (1 método) (Victor Moura)
+    │   ├── arm.cpp (8 métodos) (Vitor Falcão)
+    │   ├── background.cpp (3 métodos) (Victor Moura)
+    │   ├── boss.cpp (2 métodos) (Victor Moura)
+    │   ├── button.cpp (2 métodos) (Victor Moura)
+    │   ├── clown.cpp (17 métodos) (Romeu)
+    │   ├── dark_girl.cpp (16 métodos) (Romeu)
     │   ├── enemy.cpp (nenhum)
-    │   ├── fighter.cpp (6 métodos)
-    │   ├── fox.cpp (21 métodos)
-    │   ├── game_object_factory.cpp (23 métodos) 
-    │   ├── goop.cpp (8 métodos)
-    │   ├── hud_fox.cpp (5 métodos)
-    │   ├── hud_girl.cpp (5 métodos)
-    │   ├── level_factory.cpp (5 métodos)
-    │   ├── little_girl.cpp (16 métodos)
-    │   ├── main.cpp (1 método)
-    │   ├── music_player.cpp (2 métodos)
-    │   ├── platform.cpp (2 métodos)
-    │   ├── scorpion.cpp (14 métodos)
-    │   ├── select_arrow.cpp (4 métodos)
-    │   ├── spider.cpp (14 métodos)
-    │   ├── star.cpp (7 métodos)
-    │   └── uncle.cpp (13 métodos)
+    │   ├── fighter.cpp (6 métodos) (Bruna Pinos)
+    │   ├── fox.cpp (21 métodos) (Bruna Pinos)
+    │   ├── game_object_factory.cpp (23 métodos) (Victor Moura)
+    │   ├── goop.cpp (8 métodos) (Bruna Pinos)
+    │   ├── hud_fox.cpp (5 métodos) (Bruna Pinos)
+    │   ├── hud_girl.cpp (5 métodos) (Bruna Pinos)
+    │   ├── level_factory.cpp (5 métodos) (Bruna Pinos)
+    │   ├── little_girl.cpp (16 métodos) (Vitor Falcão)
+    │   ├── main.cpp (1 método) (Vitor Falcão)
+    │   ├── music_player.cpp (2 métodos) (Vitor Falcão)
+    │   ├── platform.cpp (2 métodos) (Vitor Falcão)
+    │   ├── scorpion.cpp (14 métodos) (Guilherme Augusto)
+    │   ├── select_arrow.cpp (4 métodos) (Vitor Falcão)
+    │   ├── spider.cpp (14 métodos) (Guilherme Augusto)
+    │   ├── star.cpp (7 métodos) (Vitor Falcão)
+    │   └── uncle.cpp (13 métodos) (Guilherme Augusto)
     └── Vagrantfile
 
 ```
