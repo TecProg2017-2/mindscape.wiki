@@ -115,10 +115,10 @@ class Javadoc_Test
 
 ```C++
 /** @class Test
-    @brief A test class.
-
-    A more detailed class description.
-*/
+ *  @brief A test class.
+ *
+ *  A more detailed class description.
+ */
 ```
 <p align="justify"> &emsp;&emsp;Here the special command \class is used to indicate that the comment block contains documentation for the class Test. Other structural commands are:</p>
 
@@ -153,52 +153,52 @@ line in this file.
 ```C++
 
 /** @file structcmd.h
-    @brief A Documented file.
-    
-    Details.
-*/
+ *  @brief A Documented file.
+ *   
+ *  Details.
+ */
 
 /** @def MAX(a,b)
-    @brief A macro that returns the maximum of \a a and \a b.
-   
-    Details.
-*/
+ *  @brief A macro that returns the maximum of \a a and \a b.
+ *  
+ *  Details.
+ */
 
 /** @var typedef unsigned int UINT32
-    @brief A type definition for a .
-    
-    Details.
-*/
+ *  @brief A type definition for a .
+ *   
+ *  Details.
+ */
 
 /** @var int errno
-    @brief Contains the last error code.
-    @warning Not thread safe!
-*/
+ *  @brief Contains the last error code.
+ *  @warning Not thread safe!
+ */
 
 /** @fn int open(const char *pathname,int flags)
-    @brief Opens a file descriptor.
-    @param pathname The name of the descriptor.
-    @param flags Opening flags.
-*/
+ *  @brief Opens a file descriptor.
+ *  @param pathname The name of the descriptor.
+ *  @param flags Opening flags.
+ */
 
 /** @fn int close(int fd)
-    @brief Closes the file descriptor \a fd.
-    @param fd The descriptor to close.
-*/
+ *  @brief Closes the file descriptor \a fd.
+ *  @param fd The descriptor to close.
+ */
 
 /** @fn size_t write(int fd,const char *buf, size_t count)
-    @brief Writes \a count bytes from \a buf to the filedescriptor \a fd.
-    @param fd The descriptor to write to.
-    @param buf The data buffer to write.
-    @param count The number of bytes to write.
-*/
+ *  @brief Writes \a count bytes from \a buf to the filedescriptor \a fd.
+ *  @param fd The descriptor to write to.
+ *  @param buf The data buffer to write.
+ *  @param count The number of bytes to write.
+ */
 
 /** @fn int read(int fd,char *buf,size_t count)
-    @brief Read bytes from a file descriptor.
-    @param fd The descriptor to read from.
-    @param buf The buffer to read into.
-    @param count The number of bytes to read.
-*/
+ *  @brief Read bytes from a file descriptor.
+ *  @param fd The descriptor to read from.
+ *  @param buf The buffer to read into.
+ *  @param count The number of bytes to read.
+ */
 #define MAX(a,b) (((a)>(b))?(a):(b))
 typedef unsigned int UINT32;
 int errno;
