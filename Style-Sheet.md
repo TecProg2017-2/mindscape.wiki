@@ -392,9 +392,9 @@
 
     // Good example
 
-    /* 
-     * Game.hpp
-     * Purpose: Contains methods to game class' management.
+    /** 
+     * @file hitbox.hpp
+     * @brief Purpose: Contains methods to game class' management.
      * 
      * MIT License
      * Copyright (c) 2017 MindScape
