@@ -443,7 +443,8 @@
 
     // Good example
     /**
-     * Resumo do código(oque esse método faz no contexto do jogo. 
+     * @brief Resumo do código(oque esse método faz no contexto do jogo.  
+     * 
      * Porque.
      *  
      * @param player ahgsdjahsd.
