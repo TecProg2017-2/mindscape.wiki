@@ -468,7 +468,7 @@
 **3.5.1.** If a piece of the code is extremely complicated or there has been an error before, there must be a single-line comment, preceded by a space, clarifying the situation.
 ```C++
     // Good example
-    int insert_pos = 0; /**< Position to insert element in sorted part of array */
+    int insert_pos = 0; // Position to insert element in sorted part of array
 
     // Bad example
     int insert_pos = 0; 
