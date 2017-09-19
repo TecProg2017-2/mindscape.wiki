@@ -32,6 +32,6 @@
 ## Sprints
 
 - [Sprint-1 :white_check_mark:](https://github.com/TecProg2017-2/mindscape/wiki/Sprint-1) 
-- [Sprint-2 ](https://github.com/TecProg2017-2/mindscape/wiki/Sprint-2)
-- [Sprint-3]()
+- [Sprint-2 :white_check_mark:](https://github.com/TecProg2017-2/mindscape/wiki/Sprint-2)
+- [Sprint-3 :white_check_mark:](https://github.com/TecProg2017-2/mindscape/wiki/Sprint-3)
 - [Sprint-4]()
