@@ -541,7 +541,8 @@
 -----
 ## 4. Best Practices
 
-**4.1.** Use const instead of magical numbers or strings.
+### 4.1 Constants
+- Use const instead of magical numbers or strings.
 
 ``` C++
     
@@ -553,7 +554,8 @@
     double latitude = 91.0000;
 ```
 
-**4.2.** Init variables as late as possible.
+### 4.2 Init variables late
+- Init variables as late as possible.
 
 ``` C++
     
@@ -571,7 +573,8 @@
     
 ```
 
-**4.3.** All variables except objects must be initialized with 0.
+### 4.3 Init variables
+- All variables except objects must be initialized with 0.
 
 ``` C++
     
@@ -584,8 +587,8 @@
     float lon;
     
 ```
-
-**4.4.** Objects must be initialized with.
+### 4.4 Init Objects
+- Objects must be initialized with.
 
 - Smart Pointer: Don't need.
 - Pointer: nullptr;
@@ -605,8 +608,8 @@
 
     
 ```
-
-**4.5.** A method must do only one task.
+### 4.5 Method
+- A method must do only one task.
 
 ``` C++
     
