@@ -21,6 +21,10 @@
   * [3.7 Control Strucures](https://github.com/TecProg2017-2/mindscape/wiki/Style-Sheet#37-control-structures)
   * [3.8 Routines](https://github.com/TecProg2017-2/mindscape/wiki/Style-Sheet#38-routines)
 * [4. Best Practices](https://github.com/TecProg2017-2/mindscape/wiki/Style-Sheet#4-best-practices)
+  * [4.1 Constants](https://github.com/TecProg2017-2/mindscape/wiki/Style-Sheet#41-constants)
+  * [4.2 Init variables late](https://github.com/TecProg2017-2/mindscape/wiki/Style-Sheet#42-init-variables-late)
+  * [4.3 Init variables](https://github.com/TecProg2017-2/mindscape/wiki/Style-Sheet#43-init-variables)
+  * [4.4 Init Objects](https://github.com/TecProg2017-2/mindscape/wiki/Style-Sheet#44-init-objects)
 * [5. Assertions](https://github.com/TecProg2017-2/mindscape/wiki/Style-Sheet#5-assertions)
 * [5. Log]()
 
