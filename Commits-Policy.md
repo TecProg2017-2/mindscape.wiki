@@ -21,3 +21,12 @@ In this second task the commits will be done by classes, that includes **.cpp** 
 ```
 [COMMENT] Apply comment in Game.cpp and Game.hpp
 ```
+
+## Third Task
+In this third task the commits will be done by classes, that includes **.cpp** and **.hpp** files for **each** commit.
+
+* Practical Example:
+```
+[INITIALIZATION] Apply initialization in Game.cpp and Game.hpp variables
+```
+
