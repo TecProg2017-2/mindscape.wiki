@@ -18,7 +18,9 @@
 
 [5. Assertions](#5-assertions)
 
-[5. Log]()
+[6. Log]()
+
+
 
 
 -----
@@ -551,7 +553,60 @@
     double latitude = 91.0000;
 ```
 
-**4.2.** A method must do only one task.
+**4.2.** Init variables as late as possible.
+
+``` C++
+    
+    // Good example
+    int lat;
+    lat ++;
+    
+    // Bad example
+    int lat;
+    runX ++;
+    runY ++;
+    put_on_player(runX, runY);
+
+    lat = 50;
+    
+```
+
+**4.3.** All variables except objects must be initialized with 0.
+
+``` C++
+    
+    // Good example
+    int lat = 0;
+    float lon = 0;
+    
+    // Bad example
+    int lat;
+    float lon;
+    
+```
+
+**4.4.** Objects must be initialized with.
+
+- Smart Pointer: Don't need.
+- Pointer: nullptr;
+- Pure Object: NULL;
+
+``` C++
+    
+    // Good example
+    MyObject* ptr = nullptr; 
+    MyObject my_object();
+    my_object = NULL;
+
+
+    // Bad example
+    MyObject* ptr;
+    MyObject my_object();
+
+    
+```
+
+**4.5.** A method must do only one task.
 
 ``` C++
     
