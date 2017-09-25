@@ -1,8 +1,8 @@
 **Sprint Number**: 4
 
-**Start**: 25/09/2017
+**Start**: 09/25/2017
 
-**End**: 02/10/2017
+**End**: 10/02/2017
 
 **Duration**: one week
 -------
@@ -28,5 +28,5 @@
 - [ ] Comment variable declaration
 
 
-Responsible:** All members.
+**Responsible:** All members.
 
