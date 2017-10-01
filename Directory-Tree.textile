@@ -90,7 +90,7 @@ mindscape
     │       ├── state_map.cpp 
     │       ├── text.cpp 
     │       ├── time.cpp 
-    │       ├── timer.cpp 
+    │       ├── timer.cpp
     │       └── translator.cpp 
     ├── include
     │   ├── action.hpp
@@ -114,9 +114,9 @@ mindscape
     │   ├── little_girl.hpp 
     │   ├── music_player.hpp 
     │   ├── platform.hpp 
-    │   ├── scorpion.hpp 
+    │   ├── scorpion.hpp (Guilherme Augusto)
     │   ├── select_arrow.hpp
-    │   ├── spider.hpp 
+    │   ├── spider.hpp (Guilherme Augusto)
     │   ├── star.hpp 
     │   └── uncle.hpp 
     ├── LICENSE.md
@@ -144,9 +144,9 @@ mindscape
     │   ├── main.cpp 
     │   ├── music_player.cpp 
     │   ├── platform.cpp 
-    │   ├── scorpion.cpp 
+    │   ├── scorpion.cpp (Guilherme Augusto)
     │   ├── select_arrow.cpp 
-    │   ├── spider.cpp 
+    │   ├── spider.cpp (Guilherme Augusto)
     │   ├── star.cpp 
     │   └── uncle.cpp 
     └── Vagrantfile
