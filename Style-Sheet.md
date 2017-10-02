@@ -8,11 +8,11 @@
 * [3.1 General](#31-general)
 * [3.2 Files](#32-Files)
 * [3.3 Classes](#33-classes)
-* [3.4 Programs](#34-programs)
+* [3.4 Routines](#34-routines)
 * [3.5 Variables](#35-variables)
 * [3.6 Paragraphs](#36-paragraphs)
 * [3.7 Control Structures](#37-control-structures)
-* [3.8 Routines](#38-routines)
+* [3.8 Individual Lines](#38-individual-lines)
 
 [4. Best Practices](#4-best-practices)
 
@@ -438,8 +438,8 @@
     
 ```
 
-### 3.8 Routines
-**3.8.1.** Must be above the method and close to it. In the first line, there must be a brief of the code explaining what the method does and, in the line below, why it is there.
+### 3.4 Routines
+**3.4.1.** Must be above the method and close to it. In the first line, there must be a brief of the code explaining what the method does and, in the line below, why it is there.
 
 ``` C++
 
@@ -460,11 +460,6 @@
 
 ```
 
-### 3.4 Programs
-**3.4.1.** 
-```C++
-//TODO
-```
 
 ### 3.5 Variables
 **3.5.1.** If a piece of the code is extremely complicated or there has been an error before, there must be a single-line comment, preceded by a space, clarifying the situation.
@@ -509,7 +504,9 @@
     
 ```
 
-**3.7.2.**  Comment individual lines.
+### 3.8 Individual Lines
+
+**3.8.1.**  Comment individual lines.
 ```C++
     // Good example
     if (*inputString != END_OF_STRING) {
@@ -533,7 +530,6 @@
     } 
     
 ```
-
 
 
 **[[Back to top|Style-Sheet]]**
