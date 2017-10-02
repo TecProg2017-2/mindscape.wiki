@@ -20,9 +20,9 @@
 
 #### **Tasks**
 
-- [ ] Initialize variables as soon as possible.
+- [X] Initialize variables as soon as possible.
 
-- [ ] Initialize variables with something, recomended as (null)
+- [X] Initialize variables with something, recomended as (null)
 
 
 
