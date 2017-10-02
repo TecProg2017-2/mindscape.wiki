@@ -21,17 +21,17 @@
 
 #### **Tasks**
 
-- [ ] Comment methods.
+- [X] Comment methods.
 
-- [ ] Comment files.
+- [X] Comment files.
 
-- [ ] Comment classes.
+- [X] Comment classes.
 
-- [ ] Insert macro comments if necessary.
+- [X] Insert macro comments if necessary.
 
-- [ ] Apply Programming Best Practices.
+- [X] Apply Programming Best Practices.
 
-- [ ] Improve code quality indicators.
+- [X] Improve code quality indicators.
 
 
 
