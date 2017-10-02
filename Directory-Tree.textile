@@ -47,7 +47,7 @@ mindscape
     │   ├── CMakeLists.txt
     │   ├── include
     │   │   ├── animation.hpp 
-    │   │   ├── audio.hpp 
+    │   │   ├── audio.hpp (Arthur Diniz)
     │   │   ├── CMakeLists.txt 
     │   │   ├── color.hpp 
     │   │   ├── component.hpp (Arthur Diniz)
@@ -74,7 +74,7 @@ mindscape
     │   │   └── translator.hpp 
     │   └── src 
     │       ├── animation.cpp 
-    │       ├── audio.cpp 
+    │       ├── audio.cpp (Arthur Diniz)
     │       ├── component.cpp (Arthur Diniz)
     │       ├── event_handler.cpp 
     │       ├── game_object.cpp (Arthur Diniz)
