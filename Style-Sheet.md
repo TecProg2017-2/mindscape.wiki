@@ -470,7 +470,7 @@
 **3.5.1.** If a piece of the code is extremely complicated or there has been an error before, there must be a single-line comment, preceded by a space, clarifying the situation.
 ```C++
     // Good example
-    int insert_pos = 0; // Position to insert element in sorted part of array
+    int insert_pos = 0;  /**< Integer. Position to insert element in sorted part of array. */
 
     // Bad example
     int insert_pos = 0; 
@@ -480,7 +480,9 @@
 **3.6.1.** In case of a block of code, document, with single or double lined comment, its intention.
 ```C++
     // Good example
-    // Swap the roots
+    /**
+     * Swap the roots.
+     */ 
     oldRoot = root[0];
     root[0] = root[1];
     root[1] = oldRoot;
@@ -497,6 +499,7 @@
     // Good example
     if (*inputString != END_OF_STRING) {
     // read past comma and subsequent blanks to get to the next input field
+    
         inputString++;
     }
    
