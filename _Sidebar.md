@@ -39,3 +39,4 @@
 - [Sprint-2 :white_check_mark:](https://github.com/TecProg2017-2/mindscape/wiki/Sprint-2)
 - [Sprint-3 :white_check_mark:](https://github.com/TecProg2017-2/mindscape/wiki/Sprint-3)
 - [Sprint-4](https://github.com/TecProg2017-2/mindscape/wiki/Sprint-4)
+- [Sprint-5 :soon:](https://github.com/TecProg2017-2/mindscape/wiki/Sprint-5)
