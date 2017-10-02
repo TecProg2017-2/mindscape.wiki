@@ -480,9 +480,8 @@
 **3.6.1.** In case of a block of code, document, with single or double lined comment, its intention.
 ```C++
     // Good example
-    /**
-     * Swap the roots.
-     */ 
+    
+    // Swap the roots.  
     oldRoot = root[0];
     root[0] = root[1];
     root[1] = oldRoot;
@@ -498,7 +497,7 @@
 ```C++
     // Good example
     if (*inputString != END_OF_STRING) {
-    // read past comma and subsequent blanks to get to the next input field
+    // Read past comma and subsequent blanks to get to the next input field
     
         inputString++;
     }
@@ -515,7 +514,7 @@
 ```C++
     // Good example
     if (*inputString != END_OF_STRING) {
-    // read past comma and subsequent blanks to get to the next input field
+    // Read past comma and subsequent blanks to get to the next input field
         inputString++;
 
         while ((*inputString == ' ') && (*inputString != END_OF_STRING)) {
@@ -527,7 +526,7 @@
 
     // Bad example
     if (*inputString != END_OF_STRING) {
-    // read past comma and subsequent blanks to get to the next input field
+    // Read past comma and subsequent blanks to get to the next input field
         inputString++;
 
         while ((*inputString == ' ') && (*inputString != END_OF_STRING)) {
