@@ -21,11 +21,11 @@
 
 #### **Tasks**
 
-- [ ] Apply Style Sheet.
+- [X] Apply Style Sheet.
 
-- [ ] Apply Programming Best Practices.
+- [X] Apply Programming Best Practices.
 
-- [ ] Improve code quality indicators.
+- [X] Improve code quality indicators.
 
 
 
