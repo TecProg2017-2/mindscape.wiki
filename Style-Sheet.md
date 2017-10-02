@@ -481,7 +481,7 @@
 ```C++
     // Good example
     
-    // Swap the roots.  
+    /* Swap the roots. */  
     oldRoot = root[0];
     root[0] = root[1];
     root[1] = oldRoot;
@@ -497,8 +497,7 @@
 ```C++
     // Good example
     if (*inputString != END_OF_STRING) {
-    // Read past comma and subsequent blanks to get to the next input field
-    
+    /* Read past comma and subsequent blanks to get to the next input field */
         inputString++;
     }
    
@@ -510,23 +509,22 @@
     
 ```
 
-**3.7.2.** Comment the end of control structures, specially when there are long blocks.
+**3.7.2.**  Comment individual lines.
 ```C++
     // Good example
     if (*inputString != END_OF_STRING) {
-    // Read past comma and subsequent blanks to get to the next input field
-        inputString++;
+    /* Read past comma and subsequent blanks to get to the next input field */
+        inputString++; /* Increments size of string*/
 
         while ((*inputString == ' ') && (*inputString != END_OF_STRING)) {
             inputString++;
         }
-    } // if -- at end of string
+    } 
 
    
-
     // Bad example
     if (*inputString != END_OF_STRING) {
-    // Read past comma and subsequent blanks to get to the next input field
+    /* Read past comma and subsequent blanks to get to the next input field */
         inputString++;
 
         while ((*inputString == ' ') && (*inputString != END_OF_STRING)) {
