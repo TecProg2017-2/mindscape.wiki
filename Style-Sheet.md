@@ -669,6 +669,42 @@ assert(spider->jump() != NULL);
 
 **[[Back to top|Style-Sheet]]**
 
+## 6. Log
 
+### 6.1 Info
+- INFO macro prints a message in the screen using the std iostream
 
+```C++
+
+    
+
+```
+
+### 6.2 Warn
+- WARN macro prints a message in the screen using the std iostream
+
+```C++
+
+```
+
+### 6.3 Error
+- ERROR macro raises and error and exit the program with faliure status
+
+```C++
+
+```
+
+### 6.4 Debug
+ - DEBUG macro prints a message in the screen using the std error output
+
+```C++
+
+```
+
+### 6.5 Assert
+- ASSERT macro tests a condition and if it returns false, stops the program and prints a message.
+
+```C++
+
+```
 
