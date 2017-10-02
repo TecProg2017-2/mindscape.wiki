@@ -95,7 +95,7 @@ mindscape
     ├── include
     │   ├── action.hpp
     │   ├── arm.hpp (Victor Moura)
-    │   ├── background.hpp 
+    │   ├── background.hpp (Victor Moura)
     │   ├── boss.hpp 
     │   ├── button.hpp 
     │   ├── clown.hpp 
@@ -108,11 +108,11 @@ mindscape
     │   ├── game_object_factory.hpp (Bruna Pinos)
     │   ├── globals.hpp
     │   ├── goop.hpp
-    │   ├── hud_fox.hpp 
+    │   ├── hud_fox.hpp (Victor Moura)
     │   ├── hud_girl.hpp 
     │   ├── level_factory.hpp 
     │   ├── little_girl.hpp (Bruna Pinos)
-    │   ├── music_player.hpp 
+    │   ├── music_player.hpp (Victor Moura)
     │   ├── platform.hpp 
     │   ├── scorpion.hpp (Guilherme Augusto)
     │   ├── select_arrow.hpp
@@ -127,7 +127,7 @@ mindscape
     ├── src (195 métodos)
     │   ├── action.cpp 
     │   ├── arm.cpp (Victor Moura)
-    │   ├── background.cpp 
+    │   ├── background.cpp (Victor Moura)
     │   ├── boss.cpp 
     │   ├── button.cpp 
     │   ├── clown.cpp (Romeu Antunes)
@@ -137,12 +137,12 @@ mindscape
     │   ├── fox.cpp 
     │   ├── game_object_factory.cpp (Bruna Pinos)
     │   ├── goop.cpp 
-    │   ├── hud_fox.cpp 
+    │   ├── hud_fox.cpp (Victor Moura)
     │   ├── hud_girl.cpp 
     │   ├── level_factory.cpp 
     │   ├── little_girl.cpp (Bruna Pinos)
     │   ├── main.cpp 
-    │   ├── music_player.cpp 
+    │   ├── music_player.cpp (Victor Moura)
     │   ├── platform.cpp 
     │   ├── scorpion.cpp (Guilherme Augusto)
     │   ├── select_arrow.cpp 
