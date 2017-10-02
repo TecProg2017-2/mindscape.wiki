@@ -26,7 +26,12 @@
   * [4.3 Init variables](https://github.com/TecProg2017-2/mindscape/wiki/Style-Sheet#43-init-variables)
   * [4.4 Init Objects](https://github.com/TecProg2017-2/mindscape/wiki/Style-Sheet#44-init-objects)
 * [5. Assertions](https://github.com/TecProg2017-2/mindscape/wiki/Style-Sheet#5-assertions)
-* [5. Log]()
+* [6. Logging System](https://github.com/TecProg2017-2/mindscape/wiki/Style-Sheet#6-logging-system)
+  * [6.1 Info](https://github.com/TecProg2017-2/mindscape/wiki/Style-Sheet#61-info)
+  * [6.2 Warn](https://github.com/TecProg2017-2/mindscape/wiki/Style-Sheet#62-warn)
+  * [6.3 Error](https://github.com/TecProg2017-2/mindscape/wiki/Style-Sheet#63-error)
+  * [6.4 Debug](https://github.com/TecProg2017-2/mindscape/wiki/Style-Sheet#64-debug)
+  * [6.5 Assert](https://github.com/TecProg2017-2/mindscape/wiki/Style-Sheet#65-assert)
 
 ## Policies
 * [Branches](https://github.com/TecProg2017-2/mindscape/wiki/Branches-Policy)
