@@ -4,7 +4,7 @@
 
 **End**: 08/28/2017
 
-**Duration**: A week
+**Duration**: One week
 
 -------
 
