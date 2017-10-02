@@ -18,7 +18,13 @@
 
 [5. Assertions](#5-assertions)
 
-[6. Log]()
+[6. Logging System](#6-logging-system)
+* [6.1 Info](#61-info)
+* [6.2 Warn](#62-warn)
+* [6.3 Error](#63-error)
+* [6.4 Debug](#64-debug)
+* [6.5 Assert](#65-assert)
+
 
 
 
@@ -669,14 +675,16 @@ assert(spider->jump() != NULL);
 
 **[[Back to top|Style-Sheet]]**
 
-## 6. Log
+## 6. Logging System
 
 ### 6.1 Info
 - INFO macro prints a message in the screen using the std iostream
 
 ```C++
+    // Good example
+    INFO("message");
 
-    
+    // Bad example
 
 ```
 
@@ -684,6 +692,10 @@ assert(spider->jump() != NULL);
 - WARN macro prints a message in the screen using the std iostream
 
 ```C++
+    // Good example
+    WARN("message");
+
+    // Bad example
 
 ```
 
@@ -691,6 +703,10 @@ assert(spider->jump() != NULL);
 - ERROR macro raises and error and exit the program with faliure status
 
 ```C++
+    // Good example
+    ERROR("message");
+
+    // Bad example
 
 ```
 
@@ -698,6 +714,10 @@ assert(spider->jump() != NULL);
  - DEBUG macro prints a message in the screen using the std error output
 
 ```C++
+    // Good example
+    DEBUG("message");
+
+    // Bad example
 
 ```
 
@@ -705,6 +725,12 @@ assert(spider->jump() != NULL);
 - ASSERT macro tests a condition and if it returns false, stops the program and prints a message.
 
 ```C++
+    // Good example
+    ASSERT("message");
+
+    // Bad example
 
 ```
+
+**[[Back to top|Style-Sheet]]**
 
