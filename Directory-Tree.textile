@@ -105,13 +105,13 @@ mindscape
     │   ├── fox.hpp 
     │   ├── game_event.hpp
     │   ├── game.hpp 
-    │   ├── game_object_factory.hpp 
+    │   ├── game_object_factory.hpp (Bruna Pinos)
     │   ├── globals.hpp
     │   ├── goop.hpp
     │   ├── hud_fox.hpp 
     │   ├── hud_girl.hpp 
     │   ├── level_factory.hpp 
-    │   ├── little_girl.hpp 
+    │   ├── little_girl.hpp (Bruna Pinos)
     │   ├── music_player.hpp 
     │   ├── platform.hpp 
     │   ├── scorpion.hpp (Guilherme Augusto)
@@ -135,12 +135,12 @@ mindscape
     │   ├── enemy.cpp 
     │   ├── fighter.cpp 
     │   ├── fox.cpp 
-    │   ├── game_object_factory.cpp 
+    │   ├── game_object_factory.cpp (Bruna Pinos)
     │   ├── goop.cpp 
     │   ├── hud_fox.cpp 
     │   ├── hud_girl.cpp 
     │   ├── level_factory.cpp 
-    │   ├── little_girl.cpp 
+    │   ├── little_girl.cpp (Bruna Pinos)
     │   ├── main.cpp 
     │   ├── music_player.cpp 
     │   ├── platform.cpp 
