@@ -51,7 +51,7 @@ mindscape
     │   │   ├── CMakeLists.txt 
     │   │   ├── color.hpp 
     │   │   ├── component.hpp (Arthur Diniz)
-    │   │   ├── event_handler.hpp 
+    │   │   ├── event_handler.hpp (Vitor Falcao)
     │   │   ├── event.hpp 
     │   │   ├── game.hpp 
     │   │   ├── game_object.hpp (Arthur Diniz)
