@@ -53,7 +53,7 @@ mindscape
     │   │   ├── component.hpp (Arthur Diniz)
     │   │   ├── event_handler.hpp (Vitor Falcao)
     │   │   ├── event.hpp 
-    │   │   ├── game.hpp 
+    │   │   ├── game.hpp (Vitor Falcao)
     │   │   ├── game_object.hpp (Arthur Diniz)
     │   │   ├── hitbox.hpp 
     │   │   ├── image.hpp 
@@ -76,9 +76,9 @@ mindscape
     │       ├── animation.cpp (Arthur Diniz)
     │       ├── audio.cpp (Arthur Diniz)
     │       ├── component.cpp (Arthur Diniz)
-    │       ├── event_handler.cpp 
+    │       ├── event_handler.cpp (Vitor Falcao)
     │       ├── game_object.cpp (Arthur Diniz)
-    │       ├── game.cpp 
+    │       ├── game.cpp (Vitor Falcao)
     │       ├── hitbox.cpp 
     │       ├── image.cpp 
     │       ├── keyboard_event.cpp 
