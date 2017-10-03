@@ -58,7 +58,7 @@ mindscape
     │   │   ├── hitbox.hpp 
     │   │   ├── image.hpp (Vitor Falcao)
     │   │   ├── keyboard_event.hpp 
-    │   │   ├── level.hpp 
+    │   │   ├── level.hpp (Vitor Falcao)
     │   │   ├── observable.hpp
     │   │   ├── observer.hpp 
     │   │   ├── persistence_dat.hpp 
@@ -82,7 +82,7 @@ mindscape
     │       ├── hitbox.cpp 
     │       ├── image.cpp (Vitor Falcao)
     │       ├── keyboard_event.cpp 
-    │       ├── level.cpp 
+    │       ├── level.cpp (Vitor Falcao)
     │       ├── persistence_dat.cpp 
     │       ├── persistence_map.cpp 
     │       ├── physics.cpp 
