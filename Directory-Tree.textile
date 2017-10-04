@@ -107,7 +107,7 @@ mindscape
     │   ├── game.hpp 
     │   ├── game_object_factory.hpp (Bruna Pinos)
     │   ├── globals.hpp
-    │   ├── goop.hpp
+    │   ├── goop.hpp (Guilherme Lacerda)
     │   ├── hud_fox.hpp (Victor Moura)
     │   ├── hud_girl.hpp 
     │   ├── level_factory.hpp 
@@ -136,7 +136,7 @@ mindscape
     │   ├── fighter.cpp 
     │   ├── fox.cpp 
     │   ├── game_object_factory.cpp (Bruna Pinos)
-    │   ├── goop.cpp 
+    │   ├── goop.cpp (Guilherme Lacerda)
     │   ├── hud_fox.cpp (Victor Moura)
     │   ├── hud_girl.cpp 
     │   ├── level_factory.cpp 
