@@ -55,7 +55,7 @@ mindscape
     │   │   ├── event.hpp 
     │   │   ├── game.hpp (Vitor Falcao)
     │   │   ├── game_object.hpp (Arthur Diniz)
-    │   │   ├── hitbox.hpp 
+    │   │   ├── hitbox.hpp (Guilherme Lacerda)
     │   │   ├── image.hpp (Vitor Falcao)
     │   │   ├── keyboard_event.hpp 
     │   │   ├── level.hpp (Vitor Falcao)
@@ -79,7 +79,7 @@ mindscape
     │       ├── event_handler.cpp (Vitor Falcao)
     │       ├── game_object.cpp (Arthur Diniz)
     │       ├── game.cpp (Vitor Falcao)
-    │       ├── hitbox.cpp 
+    │       ├── hitbox.cpp (Guilherme Lacerda)
     │       ├── image.cpp (Vitor Falcao)
     │       ├── keyboard_event.cpp 
     │       ├── level.cpp (Vitor Falcao)
