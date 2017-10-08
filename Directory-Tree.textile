@@ -46,19 +46,19 @@ mindscape
     ├── engine
     │   ├── CMakeLists.txt
     │   ├── include
-    │   │   ├── animation.hpp (Arthur Diniz)
-    │   │   ├── audio.hpp (Arthur Diniz)
+    │   │   ├── animation.hpp
+    │   │   ├── audio.hpp
     │   │   ├── CMakeLists.txt 
     │   │   ├── color.hpp 
-    │   │   ├── component.hpp (Arthur Diniz)
-    │   │   ├── event_handler.hpp (Vitor Falcao)
+    │   │   ├── component.hpp
+    │   │   ├── event_handler.hpp
     │   │   ├── event.hpp 
-    │   │   ├── game.hpp (Vitor Falcao)
-    │   │   ├── game_object.hpp (Arthur Diniz)
-    │   │   ├── hitbox.hpp (Guilherme Lacerda)
-    │   │   ├── image.hpp (Vitor Falcao)
+    │   │   ├── game.hpp
+    │   │   ├── game_object.hpp
+    │   │   ├── hitbox.hpp
+    │   │   ├── image.hpp
     │   │   ├── keyboard_event.hpp 
-    │   │   ├── level.hpp (Vitor Falcao)
+    │   │   ├── level.hpp
     │   │   ├── observable.hpp
     │   │   ├── observer.hpp 
     │   │   ├── persistence_dat.hpp 
@@ -73,16 +73,16 @@ mindscape
     │   │   ├── timer.hpp 
     │   │   └── translator.hpp 
     │   └── src 
-    │       ├── animation.cpp (Arthur Diniz)
-    │       ├── audio.cpp (Arthur Diniz)
-    │       ├── component.cpp (Arthur Diniz)
-    │       ├── event_handler.cpp (Vitor Falcao)
-    │       ├── game_object.cpp (Arthur Diniz)
-    │       ├── game.cpp (Vitor Falcao)
-    │       ├── hitbox.cpp (Guilherme Lacerda)
-    │       ├── image.cpp (Vitor Falcao)
+    │       ├── animation.cpp
+    │       ├── audio.cpp
+    │       ├── component.cpp
+    │       ├── event_handler.cpp
+    │       ├── game_object.cpp
+    │       ├── game.cpp
+    │       ├── hitbox.cpp 
+    │       ├── image.cpp 
     │       ├── keyboard_event.cpp 
-    │       ├── level.cpp (Vitor Falcao)
+    │       ├── level.cpp 
     │       ├── persistence_dat.cpp 
     │       ├── persistence_map.cpp 
     │       ├── physics.cpp 
@@ -94,8 +94,8 @@ mindscape
     │       └── translator.cpp 
     ├── include
     │   ├── action.hpp
-    │   ├── arm.hpp (Victor Moura)
-    │   ├── background.hpp (Victor Moura)
+    │   ├── arm.hpp 
+    │   ├── background.hpp 
     │   ├── boss.hpp 
     │   ├── button.hpp 
     │   ├── clown.hpp 
@@ -105,18 +105,18 @@ mindscape
     │   ├── fox.hpp 
     │   ├── game_event.hpp
     │   ├── game.hpp 
-    │   ├── game_object_factory.hpp (Bruna Pinos)
+    │   ├── game_object_factory.hpp
     │   ├── globals.hpp
-    │   ├── goop.hpp (Guilherme Lacerda)
-    │   ├── hud_fox.hpp (Victor Moura)
+    │   ├── goop.hpp
+    │   ├── hud_fox.hpp
     │   ├── hud_girl.hpp 
     │   ├── level_factory.hpp 
-    │   ├── little_girl.hpp (Bruna Pinos)
-    │   ├── music_player.hpp (Victor Moura)
+    │   ├── little_girl.hpp
+    │   ├── music_player.hpp
     │   ├── platform.hpp 
-    │   ├── scorpion.hpp (Guilherme Augusto)
+    │   ├── scorpion.hpp
     │   ├── select_arrow.hpp
-    │   ├── spider.hpp (Guilherme Augusto)
+    │   ├── spider.hpp
     │   ├── star.hpp 
     │   └── uncle.hpp 
     ├── LICENSE.md
@@ -126,27 +126,27 @@ mindscape
     │   └── packager.sh
     ├── src (195 métodos)
     │   ├── action.cpp 
-    │   ├── arm.cpp (Victor Moura)
-    │   ├── background.cpp (Victor Moura)
+    │   ├── arm.cpp
+    │   ├── background.cpp
     │   ├── boss.cpp 
     │   ├── button.cpp 
-    │   ├── clown.cpp (Romeu Antunes)
-    │   ├── dark_girl.cpp (Romeu Antunes)
+    │   ├── clown.cpp (Bruna Pinos)
+    │   ├── dark_girl.cpp 
     │   ├── enemy.cpp 
-    │   ├── fighter.cpp 
-    │   ├── fox.cpp 
+    │   ├── fighter.cpp
+    │   ├── fox.cpp (Bruna Pinos)
     │   ├── game_object_factory.cpp (Bruna Pinos)
-    │   ├── goop.cpp (Guilherme Lacerda)
-    │   ├── hud_fox.cpp (Victor Moura)
+    │   ├── goop.cpp
+    │   ├── hud_fox.cpp (Bruna Pinos)
     │   ├── hud_girl.cpp 
     │   ├── level_factory.cpp 
-    │   ├── little_girl.cpp (Bruna Pinos)
+    │   ├── little_girl.cpp 
     │   ├── main.cpp 
-    │   ├── music_player.cpp (Victor Moura)
+    │   ├── music_player.cpp 
     │   ├── platform.cpp 
-    │   ├── scorpion.cpp (Guilherme Augusto)
+    │   ├── scorpion.cpp 
     │   ├── select_arrow.cpp 
-    │   ├── spider.cpp (Guilherme Augusto)
+    │   ├── spider.cpp
     │   ├── star.cpp 
     │   └── uncle.cpp 
     └── Vagrantfile
