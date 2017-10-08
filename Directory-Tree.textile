@@ -130,7 +130,7 @@ mindscape
     │   ├── background.cpp
     │   ├── boss.cpp 
     │   ├── button.cpp 
-    │   ├── clown.cpp (Bruna Pinos)
+    │   ├── clown.cpp 
     │   ├── dark_girl.cpp 
     │   ├── enemy.cpp 
     │   ├── fighter.cpp
@@ -140,7 +140,7 @@ mindscape
     │   ├── hud_fox.cpp (Bruna Pinos)
     │   ├── hud_girl.cpp 
     │   ├── level_factory.cpp 
-    │   ├── little_girl.cpp 
+    │   ├── little_girl.cpp (Bruna Pinos)
     │   ├── main.cpp 
     │   ├── music_player.cpp 
     │   ├── platform.cpp 
