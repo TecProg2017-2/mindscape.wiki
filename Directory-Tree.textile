@@ -130,8 +130,8 @@ mindscape
     │   ├── background.cpp
     │   ├── boss.cpp 
     │   ├── button.cpp 
-    │   ├── clown.cpp 
-    │   ├── dark_girl.cpp 
+    │   ├── clown.cpp (Romeu Antunes)
+    │   ├── dark_girl.cpp (Romeu Antues) 
     │   ├── enemy.cpp 
     │   ├── fighter.cpp
     │   ├── fox.cpp (Bruna Pinos)
