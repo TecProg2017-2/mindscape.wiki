@@ -79,7 +79,7 @@ mindscape
     │       ├── event_handler.cpp
     │       ├── game_object.cpp
     │       ├── game.cpp (Victor Moura)
-    │       ├── hitbox.cpp (Victor Moura)
+    │       ├── hitbox.cpp
     │       ├── image.cpp (Victor Moura)
     │       ├── keyboard_event.cpp 
     │       ├── level.cpp 
@@ -88,7 +88,7 @@ mindscape
     │       ├── physics.cpp 
     │       ├── scene.cpp 
     │       ├── state_map.cpp 
-    │       ├── text.cpp 
+    │       ├── text.cpp (Victor Moura)
     │       ├── time.cpp 
     │       ├── timer.cpp
     │       └── translator.cpp 
