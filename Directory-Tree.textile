@@ -74,13 +74,13 @@ mindscape
     │   │   └── translator.hpp 
     │   └── src 
     │       ├── animation.cpp
-    │       ├── audio.cpp
+    │       ├── audio.cpp (Victor Moura)
     │       ├── component.cpp
     │       ├── event_handler.cpp
     │       ├── game_object.cpp
-    │       ├── game.cpp
-    │       ├── hitbox.cpp 
-    │       ├── image.cpp 
+    │       ├── game.cpp (Victor Moura)
+    │       ├── hitbox.cpp (Victor Moura)
+    │       ├── image.cpp (Victor Moura)
     │       ├── keyboard_event.cpp 
     │       ├── level.cpp 
     │       ├── persistence_dat.cpp 
@@ -138,7 +138,7 @@ mindscape
     │   ├── game_object_factory.cpp (Bruna Pinos)
     │   ├── goop.cpp
     │   ├── hud_fox.cpp (Bruna Pinos)
-    │   ├── hud_girl.cpp 
+    │   ├── hud_girl.cpp
     │   ├── level_factory.cpp 
     │   ├── little_girl.cpp (Bruna Pinos)
     │   ├── main.cpp 
