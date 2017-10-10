@@ -142,12 +142,12 @@ mindscape
     │   ├── level_factory.cpp 
     │   ├── little_girl.cpp (Bruna Pinos)
     │   ├── main.cpp 
-    │   ├── music_player.cpp 
+    │   ├── music_player.cpp (Guilherme Augusto)
     │   ├── platform.cpp 
-    │   ├── scorpion.cpp 
+    │   ├── scorpion.cpp (Guilherme Augusto)
     │   ├── select_arrow.cpp 
-    │   ├── spider.cpp
+    │   ├── spider.cpp (Guilherme Augusto)
     │   ├── star.cpp 
-    │   └── uncle.cpp 
+    │   └── uncle.cpp (Guilherme Augusto)
     └── Vagrantfile
 
