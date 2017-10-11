@@ -73,7 +73,7 @@ mindscape
     │   │   ├── timer.hpp 
     │   │   └── translator.hpp 
     │   └── src 
-    │       ├── animation.cpp
+    │       ├── animation.cpp (Vitor Falcao)
     │       ├── audio.cpp (Victor Moura)
     │       ├── component.cpp
     │       ├── event_handler.cpp (Vitor Falcao)
