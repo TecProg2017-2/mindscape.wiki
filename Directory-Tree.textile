@@ -79,7 +79,7 @@ mindscape
     │       ├── event_handler.cpp (Vitor Falcao)
     │       ├── game_object.cpp (Vitor Falcao)
     │       ├── game.cpp (Victor Moura)
-    │       ├── hitbox.cpp
+    │       ├── hitbox.cpp (Guilherme Lacerda)
     │       ├── image.cpp (Victor Moura)
     │       ├── keyboard_event.cpp 
     │       ├── level.cpp 
