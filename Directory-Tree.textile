@@ -90,7 +90,7 @@ mindscape
     │       ├── state_map.cpp 
     │       ├── text.cpp (Victor Moura)
     │       ├── time.cpp 
-    │       ├── timer.cpp
+    │       ├── timer.cpp (Guilherme Lacerda)
     │       └── translator.cpp 
     ├── include
     │   ├── action.hpp
