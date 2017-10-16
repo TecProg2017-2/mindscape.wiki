@@ -125,11 +125,11 @@ mindscape
     │   ├── mindscape.spec
     │   └── packager.sh
     ├── src (195 métodos)
-    │   ├── action.cpp 
-    │   ├── arm.cpp
-    │   ├── background.cpp
-    │   ├── boss.cpp 
-    │   ├── button.cpp 
+    │   ├── action.cpp (Arthur Diniz)
+    │   ├── arm.cpp (Arthur Diniz)
+    │   ├── background.cpp (Arthur Diniz)
+    │   ├── boss.cpp (Arthur Diniz)
+    │   ├── button.cpp (Arthur Diniz)
     │   ├── clown.cpp (Romeu Antunes)
     │   ├── dark_girl.cpp (Romeu Antues) 
     │   ├── enemy.cpp 
