@@ -82,10 +82,10 @@ mindscape
     │       ├── hitbox.cpp (Guilherme Lacerda)
     │       ├── image.cpp (Victor Moura)
     │       ├── keyboard_event.cpp 
-    │       ├── level.cpp 
+    │       ├── level.cpp (Arthur Diniz)
     │       ├── persistence_dat.cpp 
     │       ├── persistence_map.cpp 
-    │       ├── physics.cpp 
+    │       ├── physics.cpp (Arthur Diniz)
     │       ├── scene.cpp 
     │       ├── state_map.cpp 
     │       ├── text.cpp (Victor Moura)
