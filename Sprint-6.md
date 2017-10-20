@@ -1,4 +1,4 @@
-**Sprint Number**: 4
+**Sprint Number**: 6
 
 **Start**: 10/09/2017
 
