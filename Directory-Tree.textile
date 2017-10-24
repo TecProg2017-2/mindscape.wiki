@@ -73,24 +73,24 @@ mindscape
     │   │   ├── timer.hpp 
     │   │   └── translator.hpp 
     │   └── src 
-    │       ├── animation.cpp (Vitor Falcao)
+    │       ├── animation.cpp
     │       ├── audio.cpp (Victor Moura)
     │       ├── component.cpp
-    │       ├── event_handler.cpp (Vitor Falcao)
-    │       ├── game_object.cpp (Vitor Falcao)
+    │       ├── event_handler.cpp
+    │       ├── game_object.cpp
     │       ├── game.cpp (Victor Moura)
-    │       ├── hitbox.cpp (Guilherme Lacerda)
+    │       ├── hitbox.cpp
     │       ├── image.cpp (Victor Moura)
     │       ├── keyboard_event.cpp 
-    │       ├── level.cpp (Arthur Diniz)
+    │       ├── level.cpp
     │       ├── persistence_dat.cpp 
     │       ├── persistence_map.cpp 
-    │       ├── physics.cpp (Arthur Diniz)
+    │       ├── physics.cpp
     │       ├── scene.cpp 
     │       ├── state_map.cpp 
     │       ├── text.cpp (Victor Moura)
     │       ├── time.cpp 
-    │       ├── timer.cpp (Guilherme Lacerda)
+    │       ├── timer.cpp 
     │       └── translator.cpp 
     ├── include
     │   ├── action.hpp
@@ -125,21 +125,21 @@ mindscape
     │   ├── mindscape.spec
     │   └── packager.sh
     ├── src (195 métodos)
-    │   ├── action.cpp (Arthur Diniz)
-    │   ├── arm.cpp (Arthur Diniz)
-    │   ├── background.cpp (Arthur Diniz)
-    │   ├── boss.cpp (Arthur Diniz)
-    │   ├── button.cpp (Arthur Diniz)
-    │   ├── clown.cpp (Romeu Antunes)
-    │   ├── dark_girl.cpp (Romeu Antues) 
+    │   ├── action.cpp 
+    │   ├── arm.cpp 
+    │   ├── background.cpp 
+    │   ├── boss.cpp 
+    │   ├── button.cpp
+    │   ├── clown.cpp 
+    │   ├── dark_girl.cpp 
     │   ├── enemy.cpp 
     │   ├── fighter.cpp
     │   ├── fox.cpp (Bruna Pinos)
     │   ├── game_object_factory.cpp (Bruna Pinos)
-    │   ├── goop.cpp (Guilherme Lacerda)
+    │   ├── goop.cpp 
     │   ├── hud_fox.cpp (Bruna Pinos)
-    │   ├── hud_girl.cpp (Guilherme Lacerda)
-    │   ├── level_factory.cpp (Guilherme Lacerda)
+    │   ├── hud_girl.cpp 
+    │   ├── level_factory.cpp
     │   ├── little_girl.cpp (Bruna Pinos)
     │   ├── main.cpp 
     │   ├── music_player.cpp (Guilherme Augusto)
