@@ -73,11 +73,11 @@ mindscape
     │   │   ├── timer.hpp 
     │   │   └── translator.hpp 
     │   └── src 
-    │       ├── animation.cpp
+    │       ├── animation.cpp (Vitor Falcao)
     │       ├── audio.cpp (Victor Moura)
     │       ├── component.cpp
     │       ├── event_handler.cpp
-    │       ├── game_object.cpp
+    │       ├── game_object.cpp (Vitor Falcao)
     │       ├── game.cpp (Victor Moura)
     │       ├── hitbox.cpp
     │       ├── image.cpp (Victor Moura)
@@ -86,10 +86,10 @@ mindscape
     │       ├── persistence_dat.cpp 
     │       ├── persistence_map.cpp 
     │       ├── physics.cpp
-    │       ├── scene.cpp 
+    │       ├── scene.cpp (Vitor Falcao)
     │       ├── state_map.cpp 
     │       ├── text.cpp (Victor Moura)
-    │       ├── time.cpp 
+    │       ├── time.cpp (Vitor Falcao)
     │       ├── timer.cpp 
     │       └── translator.cpp 
     ├── include
