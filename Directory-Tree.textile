@@ -85,13 +85,13 @@ mindscape
     │       ├── level.cpp
     │       ├── persistence_dat.cpp 
     │       ├── persistence_map.cpp 
-    │       ├── physics.cpp
+    │       ├── physics.cpp (Arthur Diniz)
     │       ├── scene.cpp (Vitor Falcao)
     │       ├── state_map.cpp 
     │       ├── text.cpp (Victor Moura)
     │       ├── time.cpp (Vitor Falcao)
     │       ├── timer.cpp 
-    │       └── translator.cpp 
+    │       └── translator.cpp (Arthur Diniz)
     ├── include
     │   ├── action.hpp
     │   ├── arm.hpp 
