@@ -145,7 +145,7 @@ mindscape
     │   ├── music_player.cpp (Guilherme Augusto)
     │   ├── platform.cpp 
     │   ├── scorpion.cpp (Guilherme Augusto)
-    │   ├── select_arrow.cpp 
+    │   ├── select_arrow.cpp (Arthur Diniz)
     │   ├── spider.cpp (Guilherme Augusto)
     │   ├── star.cpp 
     │   └── uncle.cpp (Guilherme Augusto)
