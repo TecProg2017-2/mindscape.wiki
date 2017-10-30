@@ -138,7 +138,7 @@ mindscape
     │   ├── game_object_factory.cpp (Bruna Pinos)
     │   ├── goop.cpp 
     │   ├── hud_fox.cpp (Bruna Pinos)
-    │   ├── hud_girl.cpp 
+    │   ├── hud_girl.cpp (Guilherme Lacerda)
     │   ├── level_factory.cpp (Guilherme Lacerda)
     │   ├── little_girl.cpp (Bruna Pinos)
     │   ├── main.cpp 
