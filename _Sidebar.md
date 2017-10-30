@@ -47,4 +47,5 @@
 - [Sprint-5 :white_check_mark:](https://github.com/TecProg2017-2/mindscape/wiki/Sprint-5)
 - [Sprint-6 :white_check_mark:](https://github.com/TecProg2017-2/mindscape/wiki/Sprint-6)
 - [Sprint-7 :white_check_mark:](https://github.com/TecProg2017-2/mindscape/wiki/Sprint-7)
-- [Sprint-8 :soon:](https://github.com/TecProg2017-2/mindscape/wiki/Sprint-8)
+- [Sprint-8 :white_check_mark:](https://github.com/TecProg2017-2/mindscape/wiki/Sprint-8)
+- [Sprint-8 :soon:](https://github.com/TecProg2017-2/mindscape/wiki/Sprint-9)
