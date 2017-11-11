@@ -12,7 +12,7 @@
 |:--------------------------------:|:---------------------------------:|:----------------------------------------------------------------:|
 |       Arthur Barbosa Diniz       |     [arthurbdiniz@gmail.com]()    |         [@arthurbdiniz](https://github.com/arthurbdiniz)         |
 |      Bruna Pinos de Oliveira     |     [bruna.pinos@gmail.com]()     |           [@brunapinos](https://github.com/brunapinos)           |
-| Guilherme Augusto Nunes da Silva |  [guilherme.francais@gmail.com]() |           [@guiaugusto](https://github.com/guiaugusto)           |
+| Guilherme Augusto Nunes Silva |  [guilherme.francais@gmail.com]() |           [@guiaugusto](https://github.com/guiaugusto)           |
 |    Guilherme Guimarães Lacerda   |     [guiglacerda@gmail.com]()     |           [@guilacerda](https://github.com/guilacerda)           |
 |      Victor Correia de Moura     |     [mouracvictor@gmail.com]()    |         [@victorcmoura](https://github.com/victorcmoura)         |
 |        Vitor Falcão Costa        |     [vitorfhcosta@gmail.com]()    |             [@vitorfhc](https://github.com/vitorfhc)             |
