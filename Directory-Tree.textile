@@ -77,12 +77,12 @@ mindscape
     │       ├── audio.cpp (Victor Moura)
     │       ├── component.cpp
     │       ├── event_handler.cpp (Arthur Diniz)
-    │       ├── game_object.cpp (Vitor Falcao)
+    │       ├── game_object.cpp (Bugado)
     │       ├── game.cpp (Victor Moura)
     │       ├── hitbox.cpp (Arthur Diniz)
     │       ├── image.cpp (Victor Moura)
     │       ├── keyboard_event.cpp 
-    │       ├── level.cpp
+    │       ├── level.cpp (Vitor Falcao)
     │       ├── persistence_dat.cpp (Guilherme Lacerda)
     │       ├── persistence_map.cpp 
     │       ├── physics.cpp (Arthur Diniz)
