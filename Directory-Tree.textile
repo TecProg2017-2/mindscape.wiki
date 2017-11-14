@@ -77,7 +77,7 @@ mindscape
     │       ├── audio.cpp (Victor Moura)
     │       ├── component.cpp
     │       ├── event_handler.cpp (Arthur Diniz)
-    │       ├── game_object.cpp (Bugado)
+    │       ├── game_object.cpp (Vitor Falcao)
     │       ├── game.cpp (Victor Moura)
     │       ├── hitbox.cpp (Arthur Diniz)
     │       ├── image.cpp (Victor Moura)
