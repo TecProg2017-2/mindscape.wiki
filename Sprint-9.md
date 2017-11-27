@@ -22,3 +22,11 @@
 
 **Responsible:** All members.
 
+**TS02** - Me, as a developer, want to refactor the code with a simplicity and good presentation.
+
+#### **Tasks**
+
+- [ ] Simple code and Good presentation.
+
+**Responsible:** All members. 
+
